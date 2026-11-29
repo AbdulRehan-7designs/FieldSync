@@ -1,0 +1,870 @@
+{
+  "router": {
+    "location": {
+      "pathname": "/datasets/39d456b2-dbaa-4379-9b79-956716e22592/about",
+      "search": "",
+      "hash": "",
+      "key": "grl84p",
+      "query": {}
+    },
+    "action": "POP"
+  },
+  "form": {},
+  "appMounted": false,
+  "history": {
+    "hasHistory": false,
+    "lastLocation": "/"
+  },
+  "login": {
+    "authorities": [
+      "ROLE_CLIENT"
+    ]
+  },
+  "serverInfo": {
+    "data": {
+      "artifactId": "ggce-server",
+      "version": "2026.1.5",
+      "revision": "315508e",
+      "baseUrl": "https://api.genesys-pgr.org",
+      "publicWebsiteUrl": "https://www.genesys-pgr.org",
+      "cdnServers": [
+        "https://cdn.genesys-pgr.org",
+        "https://cdn1.genesys-pgr.org",
+        "https://cdn3.genesys-pgr.org",
+        "https://cdn2.genesys-pgr.org"
+      ],
+      "instituteCount": 581,
+      "accessionCount": 4546285,
+      "datasetCount": 577,
+      "subsetCount": 474,
+      "descriptorListCount": 121,
+      "descriptorCount": 7875,
+      "partnerCount": 70,
+      "captchaSiteKey": "e5290e50-4b7a-4a90-aba2-c6708ad08e3d",
+      "googleAnalyticsId": "UA-45584976-3",
+      "glisUrl": "https://glis.fao.org"
+    }
+  },
+  "applicationConfig": {
+    "frontendPath": "",
+    "apiUrl": "https://www.genesys-pgr.org",
+    "cdnUrl": "/static/",
+    "clientId": "anvaq.qabGicyoNgT6U4b8Uabe@www.genesys-pgr.org",
+    "sandbox": false,
+    "useMT": true,
+    "aiEnabled": true,
+    "cookies": {},
+    "lang": "en"
+  },
+  "snackbar": {
+    "content": null,
+    "args": null,
+    "button": null
+  },
+  "filterCode": {
+    "filters": {}
+  },
+  "decoder": {
+    "labels": null,
+    "countryCodes": {
+      "loading": false,
+      "data": {
+        "NZL": "New Zealand",
+        "FJI": "Fiji",
+        "PNG": "Papua New Guinea",
+        "GLP": "Guadeloupe",
+        "ZAR": "Zaire, Republic of",
+        "STP": "São Tomé and Príncipe",
+        "MHL": "Marshall Islands",
+        "WLF": "Wallis and Futuna",
+        "CUB": "Cuba",
+        "SDN": "Sudan",
+        "GMB": "Gambia",
+        "CUW": "Curaçao",
+        "MYS": "Malaysia",
+        "MYT": "Mayotte",
+        "MID": "Midway Islands",
+        "TWN": "Taiwan",
+        "POL": "Poland",
+        "SUN": "USSR, Union of Soviet Socialist Republics",
+        "OMN": "Oman",
+        "SUR": "Suriname",
+        "ARE": "United Arab Emirates",
+        "KEN": "Kenya",
+        "ARG": "Argentina",
+        "GNB": "Guinea-Bissau",
+        "ARM": "Armenia",
+        "UZB": "Uzbekistan",
+        "BTN": "Bhutan",
+        "SEN": "Senegal",
+        "TGO": "Togo",
+        "IRL": "Ireland",
+        "FLK": "Falkland Islands",
+        "IRN": "Iran",
+        "QAT": "Qatar",
+        "JTN": "Johnston Island",
+        "BDI": "Burundi",
+        "NLD": "The Netherlands",
+        "IRQ": "Iraq",
+        "SVK": "Slovakia",
+        "SVN": "Slovenia",
+        "GNQ": "Equatorial Guinea",
+        "THA": "Thailand",
+        "DHY": "Dahomey",
+        "ABW": "Aruba",
+        "ASM": "American Samoa",
+        "BUR": "Burma, Socialist Rep'c of the Union of",
+        "SWE": "Sweden",
+        "ISL": "Iceland",
+        "MKD": "North Macedonia",
+        "BEL": "Belgium",
+        "ISR": "Israel",
+        "KWT": "Kuwait",
+        "LIE": "Liechtenstein",
+        "BEN": "Benin",
+        "DZA": "Algeria",
+        "ATA": "Antarctica",
+        "ATB": "British Antarctic Territory",
+        "BES": "Bonaire, Sint Eustatius and Saba",
+        "RUS": "Russia",
+        "ATF": "French Southern Territories",
+        "ATG": "Antigua and Barbuda",
+        "ITA": "Italy",
+        "SWZ": "Eswatini",
+        "XAB": "AfricaRice",
+        "TZA": "Tanzania",
+        "XAD": "CIAT",
+        "PAK": "Pakistan",
+        "ATN": "Dronning Maud Land",
+        "XAC": "Bioversity",
+        "BFA": "Burkina Faso",
+        "CXR": "Christmas Island",
+        "PAN": "Panama",
+        "XAF": "CIP",
+        "SGP": "Singapore",
+        "UKR": "Ukraine",
+        "XAE": "CIMMYT",
+        "SGS": "South Georgia and South Sandwich Islands",
+        "XAH": "ICRAF",
+        "JEY": "Jersey",
+        "KGZ": "Kyrgyzstan",
+        "XAG": "ICARDA",
+        "XAJ": "IITA",
+        "BVT": "Bouvet Island",
+        "CHE": "Switzerland",
+        "XAI": "ICRISAT",
+        "DJI": "Djibouti",
+        "REU": "Réunion",
+        "XAK": "ILRI",
+        "XAM": "IRRI",
+        "CHL": "Chile",
+        "PRI": "Puerto Rico",
+        "CHN": "China",
+        "PRK": "North Korea",
+        "SXM": "Sint Maarten",
+        "MLI": "Mali",
+        "BWA": "Botswana",
+        "HRV": "Croatia",
+        "KHM": "Cambodia",
+        "IDN": "Indonesia",
+        "PRT": "Portugal",
+        "MLT": "Malta",
+        "TJK": "Tajikistan",
+        "VNM": "Vietnam",
+        "CYM": "Cayman Islands",
+        "PRY": "Paraguay",
+        "SHN": "St. Helena",
+        "CYP": "Cyprus",
+        "SYC": "Seychelles",
+        "RWA": "Rwanda",
+        "BGD": "Bangladesh",
+        "AUS": "Australia",
+        "AUT": "Austria",
+        "LKA": "Sri Lanka",
+        "PSE": "Palestine",
+        "GAB": "Gabon",
+        "ZWE": "Zimbabwe",
+        "YUG": "Yugoslavia, Socialist Federal Republic of",
+        "BGR": "Bulgaria",
+        "SYR": "Syria",
+        "CZE": "Czechia",
+        "NOR": "Norway",
+        "UMI": "United States Minor Outlying Islands",
+        "CIV": "Ivory Coast",
+        "MMR": "Myanmar",
+        "TKL": "Tokelau",
+        "KIR": "Kiribati",
+        "TKM": "Turkmenistan",
+        "PCI": "Pacific Islands (trust territory)",
+        "GRD": "Grenada",
+        "GRC": "Greece",
+        "PCN": "Pitcairn Islands",
+        "HTI": "Haiti",
+        "GRL": "Greenland",
+        "YEM": "Yemen",
+        "WAK": "Wake Island",
+        "AFG": "Afghanistan",
+        "AFI": "French Afars and Issas",
+        "MNE": "Montenegro",
+        "PCZ": "Panama Canal Zone",
+        "MNG": "Mongolia",
+        "NPL": "Nepal",
+        "BHS": "Bahamas",
+        "BHR": "Bahrain",
+        "MNP": "Northern Mariana Islands",
+        "GBR": "United Kingdom",
+        "SJM": "Svalbard and Jan Mayen",
+        "RHO": "Southern Rhodesia",
+        "DMA": "Dominica",
+        "TLS": "Timor-Leste",
+        "BYS": "Byelorussian SSR Soviet Socialist Republic",
+        "BIH": "Bosnia and Herzegovina",
+        "HUN": "Hungary",
+        "AGO": "Angola",
+        "PUS": "US Miscellaneous Pacific Islands",
+        "WSM": "Samoa",
+        "FRA": "France",
+        "SKM": "Sikkim",
+        "TMP": "East Timor",
+        "MOZ": "Mozambique",
+        "NAM": "Namibia",
+        "PER": "Peru",
+        "DNK": "Denmark",
+        "HVO": "Upper Volta, Republic of",
+        "GTM": "Guatemala",
+        "FRO": "Faroe Islands",
+        "SLB": "Solomon Islands",
+        "VAT": "Vatican City",
+        "SLE": "Sierra Leone",
+        "NRU": "Nauru",
+        "AIA": "Anguilla",
+        "GUF": "French Guiana",
+        "SLV": "El Salvador",
+        "GUM": "Guam",
+        "FSM": "Micronesia",
+        "DOM": "Dominican Republic",
+        "CMR": "Cameroon",
+        "GUY": "Guyana",
+        "AZE": "Azerbaijan",
+        "MAC": "Macao",
+        "GEL": "Gilbert & Ellice Islands",
+        "GEO": "Georgia",
+        "TON": "Tonga",
+        "MAF": "Saint Martin",
+        "NCL": "New Caledonia",
+        "SMR": "San Marino",
+        "ERI": "Eritrea",
+        "KNA": "Saint Kitts and Nevis",
+        "MAR": "Morocco",
+        "BLM": "Saint Barthélemy",
+        "VCT": "St Vincent and Grenadines",
+        "BLR": "Belarus",
+        "MRT": "Mauritania",
+        "BLZ": "Belize",
+        "PHL": "Philippines",
+        "NTZ": "Neutral Zone",
+        "COD": "DR Congo",
+        "COG": "Congo Republic",
+        "ESH": "Western Sahara",
+        "PYF": "French Polynesia",
+        "URY": "Uruguay",
+        "COK": "Cook Islands",
+        "COM": "Comoros",
+        "COL": "Colombia",
+        "USA": "United States",
+        "ESP": "Spain",
+        "VDR": "Viet-Nam, Democratic Republic of",
+        "EST": "Estonia",
+        "BMU": "Bermuda",
+        "MSR": "Montserrat",
+        "ZMB": "Zambia",
+        "KOR": "South Korea",
+        "SOM": "Somalia",
+        "VUT": "Vanuatu",
+        "ALA": "Åland",
+        "ECU": "Ecuador",
+        "ALB": "Albania",
+        "ETH": "Ethiopia",
+        "GGY": "Guernsey",
+        "MCO": "Monaco",
+        "NER": "Niger",
+        "LAO": "Laos",
+        "VEN": "Venezuela",
+        "GHA": "Ghana",
+        "CPV": "Cabo Verde",
+        "MDA": "Moldova",
+        "MTQ": "Martinique",
+        "MDG": "Madagascar",
+        "SPM": "Saint Pierre and Miquelon",
+        "NFK": "Norfolk Island",
+        "LBN": "Lebanon",
+        "LBR": "Liberia",
+        "BOL": "Bolivia",
+        "MDV": "Maldives",
+        "GIB": "Gibraltar",
+        "LBY": "Libya",
+        "HKG": "Hong Kong",
+        "CAF": "Central African Republic",
+        "LSO": "Lesotho",
+        "NGA": "Nigeria",
+        "MUS": "Mauritius",
+        "IMN": "Isle of Man",
+        "LCA": "Saint Lucia",
+        "JOR": "Jordan",
+        "GIN": "Guinea",
+        "VGB": "British Virgin Islands",
+        "CAN": "Canada",
+        "ROM": "Romania, Socialist Republic of",
+        "YMD": "Yemen, Democratic, People's Democratic Republic of",
+        "TCA": "Turks and Caicos Islands",
+        "TCD": "Chad",
+        "AND": "Andorra",
+        "ROU": "Romania",
+        "CRI": "Costa Rica",
+        "IND": "India",
+        "MEX": "Mexico",
+        "SRB": "Serbia",
+        "XKX": "Kosovo",
+        "KAZ": "Kazakhstan",
+        "SAU": "Saudi Arabia",
+        "ANT": "Netherlands Antilles",
+        "FXX": "France, Metropolitan",
+        "JPN": "Japan",
+        "NHB": "New Hebrides",
+        "LTU": "Lithuania",
+        "TTO": "Trinidad and Tobago",
+        "DDR": "German Democratic Republic",
+        "PLW": "Palau",
+        "CSK": "Czechoslovakia, Czechoslovak Socialist Republic",
+        "HMD": "Heard and McDonald Islands",
+        "MWI": "Malawi",
+        "SSD": "South Sudan",
+        "NIC": "Nicaragua",
+        "CCK": "Cocos (Keeling) Islands",
+        "FIN": "Finland",
+        "TUN": "Tunisia",
+        "LUX": "Luxembourg",
+        "UGA": "Uganda",
+        "IOT": "British Indian Ocean Territory",
+        "BRA": "Brazil",
+        "TUR": "Türkiye",
+        "BRB": "Barbados",
+        "TUV": "Tuvalu",
+        "DEU": "Germany",
+        "CTE": "Canton & Enderbury Islands",
+        "EGY": "Egypt",
+        "LVA": "Latvia",
+        "SCG": "Serbia and Montenegro",
+        "JAM": "Jamaica",
+        "NIU": "Niue",
+        "VIR": "U.S. Virgin Islands",
+        "ZAF": "South Africa",
+        "BRN": "Brunei",
+        "HND": "Honduras"
+      },
+      "timestamp": 1795894607039,
+      "error": null
+    },
+    "instituteNames": null
+  },
+  "dashboard": {
+    "isEditMode": false,
+    "selected": []
+  },
+  "lookups": {
+    "crops": []
+  },
+  "dialog": {
+    "key": null
+  },
+  "auditlog": {
+    "admin": {
+      "paged": null
+    }
+  },
+  "crop": {
+    "admin": {
+      "crop": null,
+      "cropNames": {}
+    },
+    "public": {
+      "list": null,
+      "details": null,
+      "trees": {}
+    }
+  },
+  "user": {
+    "admin": {
+      "user": null,
+      "paged": null,
+      "oAuthClient": null,
+      "oAuthPaged": null,
+      "modalIsOpen": false,
+      "clientAuthorizationList": null,
+      "userAuthorizationList": null
+    },
+    "dashboard": {
+      "userProfile": null
+    },
+    "public": {
+      "sidebarOpen": false,
+      "loginMenuIsFocused": false
+    }
+  },
+  "cms": {
+    "public": {
+      "articles": {},
+      "documentations": {},
+      "menus": {},
+      "loadingSlug": null,
+      "apiError": null,
+      "activityPost": {
+        "paged": null,
+        "currentPost": null,
+        "lastNews": null
+      }
+    },
+    "admin": {
+      "articles": {},
+      "paged": null,
+      "activityPost": {
+        "paged": null,
+        "currentPost": null
+      }
+    }
+  },
+  "repository": {
+    "admin": {
+      "folder": null,
+      "file": null,
+      "gallery": null,
+      "folderModalIsOpen": false,
+      "uploadProgress": null
+    }
+  },
+  "kpi": {
+    "admin": {
+      "exec": {
+        "page": null,
+        "details": null,
+        "changes": null,
+        "modalIsOpen": false
+      },
+      "dim": {
+        "page": null,
+        "details": null,
+        "modalIsOpen": false
+      },
+      "param": {
+        "page": null,
+        "details": null,
+        "modalIsOpen": false
+      }
+    },
+    "dashboard": {
+      "observations": null
+    }
+  },
+  "list": {
+    "public": {
+      "myList": {
+        "count": 0,
+        "accessionUuids": [],
+        "loaded": [],
+        "paged": null
+      }
+    }
+  },
+  "geo": {
+    "public": {
+      "countryList": null,
+      "countryDetails": null,
+      "regionList": null,
+      "regionDetails": null
+    }
+  },
+  "taxonomy": {
+    "public": {
+      "taxonomyList": null,
+      "taxonomyDetails": null
+    },
+    "dashboard": {
+      "paged": null,
+      "grinTaxonomies": null,
+      "taxonomy": null
+    }
+  },
+  "datasets": {
+    "dashboard": {
+      "dataset": null,
+      "paged": null,
+      "accessionRefs": null
+    },
+    "public": {
+      "dataset": null,
+      "paged": null,
+      "overview": null,
+      "accessionRefs": null,
+      "suggestions": null
+    }
+  },
+  "vocabulary": {
+    "admin": {
+      "currentVocabulary": null
+    },
+    "public": {
+      "currentVocabulary": null,
+      "terms": null,
+      "paged": null
+    }
+  },
+  "descriptors": {
+    "dashboard": {
+      "descriptor": null,
+      "paged": null
+    },
+    "public": {
+      "descriptorDetails": null,
+      "paged": null
+    }
+  },
+  "descriptorList": {
+    "dashboard": {
+      "descriptorList": null,
+      "paged": null,
+      "pagedQuery": null,
+      "descriptorsLoading": false
+    },
+    "public": {
+      "descriptorList": null,
+      "paged": null,
+      "overview": null,
+      "pagedQuery": null,
+      "suggestions": null
+    }
+  },
+  "partner": {
+    "dashboard": {
+      "currentPartner": null,
+      "partnerInstitutes": null
+    },
+    "public": {
+      "currentPartner": null,
+      "partnerInstitutes": null,
+      "paged": null
+    }
+  },
+  "networks": {
+    "public": {
+      "networks": null,
+      "network": null
+    },
+    "admin": {
+      "network": null,
+      "networkBlurb": null,
+      "networkInstitutes": null
+    }
+  },
+  "subsets": {
+    "dashboard": {
+      "accessionRefs": null,
+      "subset": null,
+      "paged": null
+    },
+    "public": {
+      "accessionRefs": null,
+      "subset": null,
+      "paged": null,
+      "suggestions": null
+    }
+  },
+  "accessions": {
+    "dashboard": {
+      "accession": null,
+      "paged": null
+    },
+    "public": {
+      "accession": null,
+      "retractedDoi": null,
+      "auditLog": null,
+      "paged": null,
+      "suggestions": null,
+      "images": null,
+      "overview": null,
+      "mapInfo": null,
+      "mapLayers": [
+        {
+          "name": "bio1",
+          "title": "client:model.v2.accession.AccessionGeo.climate.bio1",
+          "legendUrl": "https://a.static.genesys-pgr.org/worldclim1.4/bio1/legend.png",
+          "url": "https://{s}.static.genesys-pgr.org/worldclim1.4/bio1/{z}/{x}/{y}.png",
+          "enabled": false,
+          "opacity": 0.5,
+          "attribution": "http://worldclim.org/version1",
+          "maxZoom": 8,
+          "subdomains": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "name": "bio5",
+          "title": "client:model.v2.accession.AccessionGeo.climate.bio5",
+          "legendUrl": "https://a.static.genesys-pgr.org/worldclim1.4/bio5/legend.png",
+          "url": "https://{s}.static.genesys-pgr.org/worldclim1.4/bio5/{z}/{x}/{y}.png",
+          "enabled": false,
+          "opacity": 0.5,
+          "attribution": "http://worldclim.org/version1",
+          "maxZoom": 8,
+          "subdomains": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "name": "bio6",
+          "title": "client:model.v2.accession.AccessionGeo.climate.bio6",
+          "legendUrl": "https://a.static.genesys-pgr.org/worldclim1.4/bio6/legend.png",
+          "url": "https://{s}.static.genesys-pgr.org/worldclim1.4/bio6/{z}/{x}/{y}.png",
+          "enabled": false,
+          "opacity": 0.5,
+          "attribution": "http://worldclim.org/version1",
+          "maxZoom": 8,
+          "subdomains": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "name": "bio12",
+          "title": "client:model.v2.accession.AccessionGeo.climate.bio12",
+          "legendUrl": "https://a.static.genesys-pgr.org/worldclim1.4/bio12/legend.png",
+          "url": "https://{s}.static.genesys-pgr.org/worldclim1.4/bio12/{z}/{x}/{y}.png",
+          "enabled": false,
+          "opacity": 0.5,
+          "attribution": "http://worldclim.org/version1",
+          "maxZoom": 8,
+          "subdomains": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "name": "bio13",
+          "title": "client:model.v2.accession.AccessionGeo.climate.bio13",
+          "legendUrl": "https://a.static.genesys-pgr.org/worldclim1.4/bio13/legend.png",
+          "url": "https://{s}.static.genesys-pgr.org/worldclim1.4/bio13/{z}/{x}/{y}.png",
+          "enabled": false,
+          "opacity": 0.5,
+          "attribution": "http://worldclim.org/version1",
+          "maxZoom": 8,
+          "subdomains": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "name": "bio14",
+          "title": "client:model.v2.accession.AccessionGeo.climate.bio14",
+          "legendUrl": "https://a.static.genesys-pgr.org/worldclim1.4/bio14/legend.png",
+          "url": "https://{s}.static.genesys-pgr.org/worldclim1.4/bio14/{z}/{x}/{y}.png",
+          "enabled": false,
+          "opacity": 0.5,
+          "attribution": "http://worldclim.org/version1",
+          "maxZoom": 8,
+          "subdomains": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "name": "rcp26.bio1",
+          "title": "client:model.v2.accession.AccessionGeo.climate.rcp26.bio1",
+          "legendUrl": "https://a.static.genesys-pgr.org/worldclim1.4/future/rcp26/bio1/legend.png",
+          "url": "https://{s}.static.genesys-pgr.org/worldclim1.4/future/rcp26/bio1/{z}/{x}/{y}.png",
+          "enabled": false,
+          "opacity": 0.5,
+          "attribution": "http://ccafs-climate.org",
+          "maxZoom": 8,
+          "subdomains": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "name": "rcp26.diff1",
+          "title": "client:model.v2.accession.AccessionGeo.climate.rcp26.diff1",
+          "legendUrl": "https://a.static.genesys-pgr.org/worldclim1.4/future/rcp26/diff1/legend.png",
+          "url": "https://{s}.static.genesys-pgr.org/worldclim1.4/future/rcp26/diff1/{z}/{x}/{y}.png",
+          "enabled": false,
+          "opacity": 0.5,
+          "attribution": "http://ccafs-climate.org",
+          "maxZoom": 8,
+          "subdomains": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "name": "rcp26.bio12",
+          "title": "client:model.v2.accession.AccessionGeo.climate.rcp26.bio12",
+          "legendUrl": "https://a.static.genesys-pgr.org/worldclim1.4/future/rcp26/bio12/legend.png",
+          "url": "https://{s}.static.genesys-pgr.org/worldclim1.4/future/rcp26/bio12/{z}/{x}/{y}.png",
+          "enabled": false,
+          "opacity": 0.5,
+          "attribution": "http://ccafs-climate.org",
+          "maxZoom": 8,
+          "subdomains": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "name": "rcp85.bio1",
+          "title": "client:model.v2.accession.AccessionGeo.climate.rcp85.bio1",
+          "legendUrl": "https://a.static.genesys-pgr.org/worldclim1.4/future/rcp85/bio1/legend.png",
+          "url": "https://{s}.static.genesys-pgr.org/worldclim1.4/future/rcp85/bio1/{z}/{x}/{y}.png",
+          "enabled": false,
+          "opacity": 0.5,
+          "attribution": "http://ccafs-climate.org",
+          "maxZoom": 8,
+          "subdomains": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "name": "rcp85.diff1",
+          "title": "client:model.v2.accession.AccessionGeo.climate.rcp85.diff1",
+          "legendUrl": "https://a.static.genesys-pgr.org/worldclim1.4/future/rcp85/diff1/legend.png",
+          "url": "https://{s}.static.genesys-pgr.org/worldclim1.4/future/rcp85/diff1/{z}/{x}/{y}.png",
+          "enabled": false,
+          "opacity": 0.5,
+          "attribution": "http://ccafs-climate.org",
+          "maxZoom": 8,
+          "subdomains": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "name": "rcp85.bio12",
+          "title": "client:model.v2.accession.AccessionGeo.climate.rcp85.bio12",
+          "legendUrl": "https://a.static.genesys-pgr.org/worldclim1.4/future/rcp85/bio12/legend.png",
+          "url": "https://{s}.static.genesys-pgr.org/worldclim1.4/future/rcp85/bio12/{z}/{x}/{y}.png",
+          "enabled": false,
+          "opacity": 0.5,
+          "attribution": "http://ccafs-climate.org",
+          "maxZoom": 8,
+          "subdomains": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        }
+      ],
+      "defaultLayer": {
+        "name": "Current selection",
+        "default": true,
+        "enabled": true,
+        "opacity": 1,
+        "color": "578218"
+      },
+      "myMaps": [],
+      "subsetting": null,
+      "analogues": null,
+      "subsettingIndicators": {
+        "indicatorGroups": null,
+        "indicatorMap": {},
+        "indicatorPeriodsMap": {}
+      }
+    },
+    "ai": {
+      "chatId": null,
+      "messages": null
+    }
+  },
+  "institutes": {
+    "dashboard": {
+      "institute": null,
+      "paged": null,
+      "article": null
+    },
+    "public": {
+      "institute": null,
+      "paged": null
+    }
+  },
+  "requests": {
+    "admin": {
+      "request": null,
+      "accessions": null,
+      "paged": null,
+      "pagedSub": null,
+      "isEditMode": false,
+      "selected": []
+    },
+    "public": {
+      "requestInfo": null,
+      "requestStatus": null,
+      "accessions": null
+    },
+    "dashboard": {
+      "request": null,
+      "accessions": null,
+      "paged": null,
+      "pagedMy": null,
+      "isEditMode": false,
+      "selected": []
+    }
+  },
+  "divtree": {
+    "dashboard": {
+      "accessionRefs": null,
+      "divtree": null,
+      "paged": null
+    },
+    "public": {
+      "accessionRefs": null,
+      "divtree": null
+    }
+  },
+  "cluster": {
+    "admin": {
+      "indexesAndAliases": null
+    }
+  },
+  "bibliography": {
+    "dashboard": {
+      "paged": null,
+      "theOne": null
+    },
+    "public": {
+      "paged": null,
+      "citation": null
+    }
+  }
+}

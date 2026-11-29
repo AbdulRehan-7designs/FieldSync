@@ -1,0 +1,19 @@
+dataset_id,category,rationale
+supabase_crop_varieties,TRADITIONAL_VARIETY; CROP,Traditional variety records and crop identity are combined in this source table.
+supabase_climate_regions,GEOGRAPHY; CLIMATE; RAINFALL; SOIL,"Regional point profiles; averages/stress attributes, not historical monthly observations."
+supabase_variety_region_matches,CROP_RECOMMENDATION,Stored variety-region scores; methodology/provenance requires validation.
+supabase_seed_banks,BIODIVERSITY; REFERENCE,Seed-bank directory with location/contact metadata.
+supabase/seed_data.sql,OTHER,Multi-table SQL seed artifact; not a raw CSV or independently validated upstream source.
+source_crop_recommendation_csv,CROP_RECOMMENDATION; REFERENCE,Classification based on source filename and observed columns only; semantics and provenance remain subject to the issue register. Source path: data/raw/Crop_recommendation.csv.
+source_data_dictionary_1_csv,METADATA; DATA_DICTIONARY,Classification based on source filename and observed columns only; semantics and provenance remain subject to the issue register. Source path: data/raw/DATA_DICTIONARY (1).csv.
+source_datafile_xls,SOIL; TIME_SERIES,Classification based on source filename and observed columns only; semantics and provenance remain subject to the issue register. Source path: data/raw/datafile.xls.
+source_datafile_1_xls,SOIL; TIME_SERIES,Classification based on source filename and observed columns only; semantics and provenance remain subject to the issue register. Source path: data/raw/datafile (1).xls.
+source_datafile_2_xls,SOIL; TIME_SERIES,Classification based on source filename and observed columns only; semantics and provenance remain subject to the issue register. Source path: data/raw/datafile (2).xls.
+source_district_wise_rainfall_normal_csv,RAINFALL; NORMALS,Classification based on source filename and observed columns only; semantics and provenance remain subject to the issue register. Source path: data/raw/district wise rainfall normal.csv.
+source_india_rainfall_crop_yield_2014_2024_csv,CROP_YIELD; CLIMATE; AGRICULTURE,Classification based on source filename and observed columns only; semantics and provenance remain subject to the issue register. Source path: data/raw/india_rainfall_crop_yield_2014_2024.csv.
+source_rainfall_in_india_1901_2015_csv,RAINFALL; TIME_SERIES,Classification based on source filename and observed columns only; semantics and provenance remain subject to the issue register. Source path: data/raw/rainfall in india 1901-2015.csv.
+source_gis_output_shp,GIS; METADATA,Classification based on source filename and observed columns only; semantics and provenance remain subject to the issue register. Source path: data/raw/gis/output.shp.
+source_gis_output_dbf,GEOGRAPHY; ATTRIBUTE_TABLE,Classification based on source filename and observed columns only; semantics and provenance remain subject to the issue register. Source path: data/raw/gis/output.dbf.
+source_gis_output_shx,GIS; METADATA,Classification based on source filename and observed columns only; semantics and provenance remain subject to the issue register. Source path: data/raw/gis/output.shx.
+source_gis_output_prj,GIS; METADATA,Classification based on source filename and observed columns only; semantics and provenance remain subject to the issue register. Source path: data/raw/gis/output.prj.
+source_gis_output_cpg,GIS; METADATA,Classification based on source filename and observed columns only; semantics and provenance remain subject to the issue register. Source path: data/raw/gis/output.cpg.

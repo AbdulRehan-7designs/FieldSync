@@ -1,0 +1,47 @@
+[
+  {
+    "dataset": "district wise rainfall normal.csv",
+    "rows": "641",
+    "matched_rows": "409",
+    "row_match_pct": "63.81",
+    "distinct_state_district_pairs": "641",
+    "matched_distinct_pairs": "409",
+    "pair_match_pct": "63.81"
+  },
+  {
+    "dataset": "datafile (1).xls",
+    "rows": "7956",
+    "matched_rows": "0",
+    "row_match_pct": "0.00",
+    "distinct_state_district_pairs": "32",
+    "matched_distinct_pairs": "0",
+    "pair_match_pct": "0.00"
+  },
+  {
+    "dataset": "datafile (2).xls",
+    "rows": "8680",
+    "matched_rows": "8432",
+    "row_match_pct": "97.14",
+    "distinct_state_district_pairs": "35",
+    "matched_distinct_pairs": "34",
+    "pair_match_pct": "97.14"
+  },
+  {
+    "dataset": "datafile.xls",
+    "rows": "2480",
+    "matched_rows": "1736",
+    "row_match_pct": "70.00",
+    "distinct_state_district_pairs": "10",
+    "matched_distinct_pairs": "7",
+    "pair_match_pct": "70.00"
+  },
+  {
+    "dataset": "india_rainfall_crop_yield_2014_2024.csv",
+    "rows": "7920",
+    "matched_rows": "5544",
+    "row_match_pct": "70.00",
+    "distinct_state_district_pairs": "40",
+    "matched_distinct_pairs": "28",
+    "pair_match_pct": "70.00"
+  }
+]

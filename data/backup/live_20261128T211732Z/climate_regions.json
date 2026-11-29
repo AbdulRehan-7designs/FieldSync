@@ -1,0 +1,685 @@
+[
+  {
+    "id": "bc994441-719c-435a-ae67-23eebdf47054",
+    "name": "Barmer Arid Zone",
+    "state": "Rajasthan",
+    "district": "Barmer",
+    "latitude": 25.75,
+    "longitude": 71.39,
+    "climate_zone": "Arid",
+    "primary_stress": "Drought",
+    "secondary_stresses": [
+      "Heat",
+      "Salinity"
+    ],
+    "avg_rainfall_mm": 277,
+    "avg_temperature_c": 27.6,
+    "soil_types": [
+      "Sandy",
+      "Arid",
+      "Sandy Loam"
+    ],
+    "current_crops": [
+      "Pearl Millet",
+      "Moth Bean",
+      "Cluster Bean",
+      "Sesame"
+    ],
+    "vulnerability_score": 9.1,
+    "population_affected": 2603751,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "ae19c245-9f7c-44f1-bbba-126a7c609c10",
+    "name": "Anantapur Rainshadow Belt",
+    "state": "Andhra Pradesh",
+    "district": "Anantapur",
+    "latitude": 14.68,
+    "longitude": 77.6,
+    "climate_zone": "Semi-Arid",
+    "primary_stress": "Drought",
+    "secondary_stresses": [
+      "Heat"
+    ],
+    "avg_rainfall_mm": 552,
+    "avg_temperature_c": 28.4,
+    "soil_types": [
+      "Red Sandy",
+      "Red Loam",
+      "Black"
+    ],
+    "current_crops": [
+      "Groundnut",
+      "Finger Millet",
+      "Pigeonpea",
+      "Sorghum"
+    ],
+    "vulnerability_score": 8.75,
+    "population_affected": 4081148,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "b05d00c6-8f77-4808-8b83-1883f4023dcd",
+    "name": "Latur Marathwada Plateau",
+    "state": "Maharashtra",
+    "district": "Latur",
+    "latitude": 18.4,
+    "longitude": 76.56,
+    "climate_zone": "Semi-Arid",
+    "primary_stress": "Drought",
+    "secondary_stresses": [
+      "Heat"
+    ],
+    "avg_rainfall_mm": 740,
+    "avg_temperature_c": 26.8,
+    "soil_types": [
+      "Black",
+      "Clay Loam"
+    ],
+    "current_crops": [
+      "Soybean",
+      "Pigeonpea",
+      "Sorghum",
+      "Black Gram"
+    ],
+    "vulnerability_score": 8.4,
+    "population_affected": 2454196,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "8424eedd-1577-4c6b-aed5-6287fad60bb0",
+    "name": "Gulbarga Deccan Dryland",
+    "state": "Karnataka",
+    "district": "Kalaburagi",
+    "latitude": 17.33,
+    "longitude": 76.83,
+    "climate_zone": "Semi-Arid",
+    "primary_stress": "Drought",
+    "secondary_stresses": [
+      "Heat"
+    ],
+    "avg_rainfall_mm": 777,
+    "avg_temperature_c": 27.2,
+    "soil_types": [
+      "Black",
+      "Red Loam"
+    ],
+    "current_crops": [
+      "Pigeonpea",
+      "Sorghum",
+      "Pearl Millet",
+      "Chickpea"
+    ],
+    "vulnerability_score": 8.2,
+    "population_affected": 2566326,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "f126aa56-82b8-4dfb-aec2-40a0bb020054",
+    "name": "Jaisalmer Thar Desert",
+    "state": "Rajasthan",
+    "district": "Jaisalmer",
+    "latitude": 26.92,
+    "longitude": 70.9,
+    "climate_zone": "Arid",
+    "primary_stress": "Drought",
+    "secondary_stresses": [
+      "Heat",
+      "Salinity"
+    ],
+    "avg_rainfall_mm": 185,
+    "avg_temperature_c": 27.1,
+    "soil_types": [
+      "Sandy",
+      "Arid"
+    ],
+    "current_crops": [
+      "Pearl Millet",
+      "Moth Bean",
+      "Mustard",
+      "Wheat"
+    ],
+    "vulnerability_score": 9.5,
+    "population_affected": 669919,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "56ed0c4d-a39d-4f61-aa27-3dec19021bdb",
+    "name": "Dhemaji Brahmaputra Floodplain",
+    "state": "Assam",
+    "district": "Dhemaji",
+    "latitude": 27.47,
+    "longitude": 94.57,
+    "climate_zone": "Humid",
+    "primary_stress": "Flood",
+    "secondary_stresses": [
+      "Pest Outbreak"
+    ],
+    "avg_rainfall_mm": 2650,
+    "avg_temperature_c": 23.8,
+    "soil_types": [
+      "Alluvial",
+      "Silty Clay",
+      "Sandy Loam"
+    ],
+    "current_crops": [
+      "Rice",
+      "Mustard",
+      "Black Gram",
+      "Mungbean"
+    ],
+    "vulnerability_score": 9.2,
+    "population_affected": 686133,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "c8ad8488-0edf-4890-b714-41dd9b6695ac",
+    "name": "Darbhanga Mithila Basin",
+    "state": "Bihar",
+    "district": "Darbhanga",
+    "latitude": 26.17,
+    "longitude": 85.9,
+    "climate_zone": "Sub-Humid",
+    "primary_stress": "Flood",
+    "secondary_stresses": [
+      "Heat"
+    ],
+    "avg_rainfall_mm": 1142,
+    "avg_temperature_c": 25.4,
+    "soil_types": [
+      "Alluvial",
+      "Clay Loam",
+      "Silty Clay"
+    ],
+    "current_crops": [
+      "Rice",
+      "Wheat",
+      "Maize",
+      "Mungbean"
+    ],
+    "vulnerability_score": 8.9,
+    "population_affected": 3937385,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "67566b2f-3509-464a-84c4-35992a1bd7de",
+    "name": "Alappuzha Kuttanad Wetlands",
+    "state": "Kerala",
+    "district": "Alappuzha",
+    "latitude": 9.49,
+    "longitude": 76.33,
+    "climate_zone": "Coastal",
+    "primary_stress": "Flood",
+    "secondary_stresses": [
+      "Salinity"
+    ],
+    "avg_rainfall_mm": 2920,
+    "avg_temperature_c": 27.5,
+    "soil_types": [
+      "Acid Sulfate Clay",
+      "Alluvial",
+      "Coastal Saline"
+    ],
+    "current_crops": [
+      "Rice",
+      "Coconut",
+      "Sesame"
+    ],
+    "vulnerability_score": 8.65,
+    "population_affected": 2127789,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "2589563c-a9ad-4106-90c6-eb3e0e741510",
+    "name": "East Champaran Gandak Basin",
+    "state": "Bihar",
+    "district": "East Champaran",
+    "latitude": 26.65,
+    "longitude": 84.85,
+    "climate_zone": "Sub-Humid",
+    "primary_stress": "Flood",
+    "secondary_stresses": [
+      "Heat"
+    ],
+    "avg_rainfall_mm": 1240,
+    "avg_temperature_c": 25.1,
+    "soil_types": [
+      "Alluvial",
+      "Tarai Silty Loam",
+      "Clay Loam"
+    ],
+    "current_crops": [
+      "Rice",
+      "Wheat",
+      "Sugarcane",
+      "Lentil"
+    ],
+    "vulnerability_score": 8.7,
+    "population_affected": 5099371,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "8408ed06-8830-40ee-80de-b8ee27f9dd40",
+    "name": "Morigaon Kopili-Brahmaputra Valley",
+    "state": "Assam",
+    "district": "Morigaon",
+    "latitude": 26.25,
+    "longitude": 92.34,
+    "climate_zone": "Humid",
+    "primary_stress": "Flood",
+    "secondary_stresses": [
+      "Salinity"
+    ],
+    "avg_rainfall_mm": 1880,
+    "avg_temperature_c": 24.4,
+    "soil_types": [
+      "Alluvial",
+      "Silty Clay"
+    ],
+    "current_crops": [
+      "Rice",
+      "Jute",
+      "Mungbean",
+      "Mustard"
+    ],
+    "vulnerability_score": 8.95,
+    "population_affected": 957423,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "400e08cf-fb87-4717-9f9f-091e249667f3",
+    "name": "Bhavnagar Bhal Coastal Tract",
+    "state": "Gujarat",
+    "district": "Bhavnagar",
+    "latitude": 21.76,
+    "longitude": 72.15,
+    "climate_zone": "Coastal",
+    "primary_stress": "Salinity",
+    "secondary_stresses": [
+      "Drought",
+      "Heat"
+    ],
+    "avg_rainfall_mm": 610,
+    "avg_temperature_c": 27.3,
+    "soil_types": [
+      "Coastal Saline",
+      "Black",
+      "Saline"
+    ],
+    "current_crops": [
+      "Wheat",
+      "Pearl Millet",
+      "Cotton",
+      "Mustard"
+    ],
+    "vulnerability_score": 8.3,
+    "population_affected": 2880365,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "e0101b94-ebf7-4181-bd0e-7707f0f1da0e",
+    "name": "South 24 Parganas Sundarbans",
+    "state": "West Bengal",
+    "district": "South 24 Parganas",
+    "latitude": 22.16,
+    "longitude": 88.43,
+    "climate_zone": "Coastal",
+    "primary_stress": "Salinity",
+    "secondary_stresses": [
+      "Flood"
+    ],
+    "avg_rainfall_mm": 1820,
+    "avg_temperature_c": 26.5,
+    "soil_types": [
+      "Coastal Saline",
+      "Silty Clay",
+      "Alluvial"
+    ],
+    "current_crops": [
+      "Rice",
+      "Mungbean",
+      "Sunflower",
+      "Vegetables"
+    ],
+    "vulnerability_score": 9.3,
+    "population_affected": 8161961,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "2962b8cc-6838-4011-bf76-7ce9d7dbb1d7",
+    "name": "Krishna Coastal Delta",
+    "state": "Andhra Pradesh",
+    "district": "Krishna",
+    "latitude": 16.17,
+    "longitude": 81.13,
+    "climate_zone": "Coastal",
+    "primary_stress": "Salinity",
+    "secondary_stresses": [
+      "Flood",
+      "Heat"
+    ],
+    "avg_rainfall_mm": 1030,
+    "avg_temperature_c": 28.2,
+    "soil_types": [
+      "Coastal Saline",
+      "Alluvial",
+      "Clay Loam"
+    ],
+    "current_crops": [
+      "Rice",
+      "Black Gram",
+      "Mungbean",
+      "Cotton"
+    ],
+    "vulnerability_score": 8.1,
+    "population_affected": 4517398,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "3afd81c8-2e66-40f5-9fe3-75bdd38309a9",
+    "name": "Ramanathapuram Coastal Belt",
+    "state": "Tamil Nadu",
+    "district": "Ramanathapuram",
+    "latitude": 9.37,
+    "longitude": 78.83,
+    "climate_zone": "Coastal",
+    "primary_stress": "Salinity",
+    "secondary_stresses": [
+      "Drought",
+      "Heat"
+    ],
+    "avg_rainfall_mm": 827,
+    "avg_temperature_c": 29.1,
+    "soil_types": [
+      "Coastal Saline",
+      "Red Sandy",
+      "Black"
+    ],
+    "current_crops": [
+      "Rice",
+      "Finger Millet",
+      "Chilli",
+      "Sesame"
+    ],
+    "vulnerability_score": 8.55,
+    "population_affected": 1353445,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "4cab8ee7-8988-4feb-ab26-541bb0b7a1d0",
+    "name": "Khulna Sundarbans Delta",
+    "state": "Sundarbans",
+    "district": "Khulna",
+    "latitude": 22.82,
+    "longitude": 89.55,
+    "climate_zone": "Coastal",
+    "primary_stress": "Salinity",
+    "secondary_stresses": [
+      "Flood"
+    ],
+    "avg_rainfall_mm": 1785,
+    "avg_temperature_c": 26.2,
+    "soil_types": [
+      "Coastal Saline",
+      "Silty Clay",
+      "Alluvial"
+    ],
+    "current_crops": [
+      "Rice",
+      "Sesame",
+      "Mungbean",
+      "Mustard"
+    ],
+    "vulnerability_score": 9.15,
+    "population_affected": 2318527,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "08eb0fc3-13d7-4133-9c28-9e5d39aa464a",
+    "name": "Churu Arid Heat Belt",
+    "state": "Rajasthan",
+    "district": "Churu",
+    "latitude": 28.3,
+    "longitude": 74.97,
+    "climate_zone": "Arid",
+    "primary_stress": "Heat",
+    "secondary_stresses": [
+      "Drought",
+      "Cold"
+    ],
+    "avg_rainfall_mm": 355,
+    "avg_temperature_c": 26.4,
+    "soil_types": [
+      "Sandy",
+      "Arid",
+      "Sandy Loam"
+    ],
+    "current_crops": [
+      "Pearl Millet",
+      "Moth Bean",
+      "Wheat",
+      "Mustard"
+    ],
+    "vulnerability_score": 8.85,
+    "population_affected": 2039547,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "d90a8597-b552-401b-ada1-d9d967f62c73",
+    "name": "Banda Bundelkhand Plain",
+    "state": "Uttar Pradesh",
+    "district": "Banda",
+    "latitude": 25.47,
+    "longitude": 80.34,
+    "climate_zone": "Semi-Arid",
+    "primary_stress": "Heat",
+    "secondary_stresses": [
+      "Drought"
+    ],
+    "avg_rainfall_mm": 860,
+    "avg_temperature_c": 26.1,
+    "soil_types": [
+      "Black",
+      "Alluvial",
+      "Red Sandy"
+    ],
+    "current_crops": [
+      "Wheat",
+      "Chickpea",
+      "Sesame",
+      "Mungbean"
+    ],
+    "vulnerability_score": 8.45,
+    "population_affected": 1799410,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "e7fdc1bb-4dc5-433b-b8a4-69f0013610ac",
+    "name": "Wardha Vidarbha Basin",
+    "state": "Maharashtra",
+    "district": "Wardha",
+    "latitude": 20.74,
+    "longitude": 78.6,
+    "climate_zone": "Semi-Arid",
+    "primary_stress": "Heat",
+    "secondary_stresses": [
+      "Drought"
+    ],
+    "avg_rainfall_mm": 1015,
+    "avg_temperature_c": 27.4,
+    "soil_types": [
+      "Black",
+      "Clay Loam"
+    ],
+    "current_crops": [
+      "Cotton",
+      "Soybean",
+      "Sesame",
+      "Pigeonpea"
+    ],
+    "vulnerability_score": 8.05,
+    "population_affected": 1300774,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "5bc49bee-c781-430d-be87-2057db1ee15a",
+    "name": "Bikaner Northern Thar",
+    "state": "Rajasthan",
+    "district": "Bikaner",
+    "latitude": 28.02,
+    "longitude": 73.31,
+    "climate_zone": "Arid",
+    "primary_stress": "Heat",
+    "secondary_stresses": [
+      "Drought",
+      "Salinity"
+    ],
+    "avg_rainfall_mm": 265,
+    "avg_temperature_c": 26.7,
+    "soil_types": [
+      "Sandy",
+      "Arid",
+      "Saline"
+    ],
+    "current_crops": [
+      "Pearl Millet",
+      "Cluster Bean",
+      "Mustard",
+      "Wheat"
+    ],
+    "vulnerability_score": 8.9,
+    "population_affected": 2363937,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "63bb9ffa-e065-49b0-bf0c-4dc49770409b",
+    "name": "Leh Cold Desert",
+    "state": "Ladakh",
+    "district": "Leh",
+    "latitude": 34.15,
+    "longitude": 77.58,
+    "climate_zone": "Arid",
+    "primary_stress": "Cold",
+    "secondary_stresses": [
+      "Drought"
+    ],
+    "avg_rainfall_mm": 102,
+    "avg_temperature_c": 5.8,
+    "soil_types": [
+      "Mountain",
+      "Sandy Loam",
+      "Sandy"
+    ],
+    "current_crops": [
+      "Barley",
+      "Wheat",
+      "Buckwheat",
+      "Peas"
+    ],
+    "vulnerability_score": 8.6,
+    "population_affected": 133487,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "c4720bbe-c0b5-48bc-9ecb-4c3c9f8eca6f",
+    "name": "Shimla Mid-Himalayan Hills",
+    "state": "Himachal Pradesh",
+    "district": "Shimla",
+    "latitude": 31.1,
+    "longitude": 77.17,
+    "climate_zone": "Sub-Humid",
+    "primary_stress": "Cold",
+    "secondary_stresses": [
+      "Drought"
+    ],
+    "avg_rainfall_mm": 1480,
+    "avg_temperature_c": 13.4,
+    "soil_types": [
+      "Mountain",
+      "Forest Loam",
+      "Sandy Loam"
+    ],
+    "current_crops": [
+      "Wheat",
+      "Finger Millet",
+      "Maize",
+      "Kidney Bean"
+    ],
+    "vulnerability_score": 7.2,
+    "population_affected": 814010,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "b37c65fd-2c45-4feb-8448-78703c4b60b5",
+    "name": "Srinagar Kashmir Valley",
+    "state": "Jammu and Kashmir",
+    "district": "Srinagar",
+    "latitude": 34.08,
+    "longitude": 74.8,
+    "climate_zone": "Sub-Humid",
+    "primary_stress": "Cold",
+    "secondary_stresses": [
+      "Flood"
+    ],
+    "avg_rainfall_mm": 710,
+    "avg_temperature_c": 13.8,
+    "soil_types": [
+      "Mountain",
+      "Alluvial",
+      "Clay Loam"
+    ],
+    "current_crops": [
+      "Rice",
+      "Wheat",
+      "Saffron",
+      "Mustard"
+    ],
+    "vulnerability_score": 7.6,
+    "population_affected": 1236829,
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  }
+]

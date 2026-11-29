@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<archive xmlns="http://rs.tdwg.org/dwc/text/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://rs.tdwg.org/dwc/text/ http://rs.tdwg.org/dwc/text/tdwg_dwc_text.xsd">
+<core encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>core.csv</location></files>
+	<id index="0" />
+	<field index="1" term="http://purl.org/germplasm/germplasmType#wiewsInstituteID"/>
+	<field index="2" term="http://purl.org/germplasm/germplasmTerm#germplasmIdentifier"/>
+	<field index="3" term="http://rs.tdwg.org/dwc/terms/genus"/>
+</core>
+<extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>leafhopp.csv</location></files>
+	<coreid index="0" />
+	<field index="1" term="http://rs.tdwg.org/dwc/terms/datasetID"/>
+	<field index="2" term="http://www.genesys-pgr.org/descriptors//1251"/>
+</extension>
+<extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>leaffold.csv</location></files>
+	<coreid index="0" />
+	<field index="1" term="http://rs.tdwg.org/dwc/terms/datasetID"/>
+	<field index="2" term="http://www.genesys-pgr.org/descriptors//1252"/>
+</extension>
+<extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>whorlmag.csv</location></files>
+	<coreid index="0" />
+	<field index="1" term="http://rs.tdwg.org/dwc/terms/datasetID"/>
+	<field index="2" term="http://www.genesys-pgr.org/descriptors//1253"/>
+</extension>
+<extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>strpstem.csv</location></files>
+	<coreid index="0" />
+	<field index="1" term="http://rs.tdwg.org/dwc/terms/datasetID"/>
+	<field index="2" term="http://www.genesys-pgr.org/descriptors//1254"/>
+</extension>
+<extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>yellstem.csv</location></files>
+	<coreid index="0" />
+	<field index="1" term="http://rs.tdwg.org/dwc/terms/datasetID"/>
+	<field index="2" term="http://www.genesys-pgr.org/descriptors//1255"/>
+</extension>
+<extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>wbhopp.csv</location></files>
+	<coreid index="0" />
+	<field index="1" term="http://rs.tdwg.org/dwc/terms/datasetID"/>
+	<field index="2" term="http://www.genesys-pgr.org/descriptors//1256"/>
+</extension>
+<extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>zigzaghopp.csv</location></files>
+	<coreid index="0" />
+	<field index="1" term="http://rs.tdwg.org/dwc/terms/datasetID"/>
+	<field index="2" term="http://www.genesys-pgr.org/descriptors//1257"/>
+</extension>
+<extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>brwnhopp1.csv</location></files>
+	<coreid index="0" />
+	<field index="1" term="http://rs.tdwg.org/dwc/terms/datasetID"/>
+	<field index="2" term="http://www.genesys-pgr.org/descriptors//1258"/>
+</extension>
+<extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>brwnhopp2.csv</location></files>
+	<coreid index="0" />
+	<field index="1" term="http://rs.tdwg.org/dwc/terms/datasetID"/>
+	<field index="2" term="http://www.genesys-pgr.org/descriptors//1259"/>
+</extension>
+<extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>brwnhopp3.csv</location></files>
+	<coreid index="0" />
+	<field index="1" term="http://rs.tdwg.org/dwc/terms/datasetID"/>
+	<field index="2" term="http://www.genesys-pgr.org/descriptors//1260"/>
+</extension>
+<extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>alkitoler.csv</location></files>
+	<coreid index="0" />
+	<field index="1" term="http://rs.tdwg.org/dwc/terms/datasetID"/>
+	<field index="2" term="http://www.genesys-pgr.org/descriptors//1261"/>
+</extension>
+<extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>coldtoler.csv</location></files>
+	<coreid index="0" />
+	<field index="1" term="http://rs.tdwg.org/dwc/terms/datasetID"/>
+	<field index="2" term="http://www.genesys-pgr.org/descriptors//1262"/>
+</extension>
+<extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>floodtol.csv</location></files>
+	<coreid index="0" />
+	<field index="1" term="http://rs.tdwg.org/dwc/terms/datasetID"/>
+	<field index="2" term="http://www.genesys-pgr.org/descriptors//1263"/>
+</extension>
+<extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>zincdef.csv</location></files>
+	<coreid index="0" />
+	<field index="1" term="http://rs.tdwg.org/dwc/terms/datasetID"/>
+	<field index="2" term="http://www.genesys-pgr.org/descriptors//1264"/>
+</extension>
+<extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>saltolea.csv</location></files>
+	<coreid index="0" />
+	<field index="1" term="http://rs.tdwg.org/dwc/terms/datasetID"/>
+	<field index="2" term="http://www.genesys-pgr.org/descriptors//1265"/>
+</extension>
+<extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>seedvig.csv</location></files>
+	<coreid index="0" />
+	<field index="1" term="http://rs.tdwg.org/dwc/terms/datasetID"/>
+	<field index="2" term="http://www.genesys-pgr.org/descriptors//1266"/>
+</extension>
+<extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="0">
+	<files><location>droughtrec.csv</location></files>
+	<coreid index="0" />
+	<field index="1" term="http://rs.tdwg.org/dwc/terms/datasetID"/>
+	<field index="2" term="http://www.genesys-pgr.org/descriptors//1267"/>
+</extension>
+</archive>

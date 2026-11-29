@@ -1,0 +1,985 @@
+[
+  {
+    "id": "10dd43a4-78c9-424f-8e29-ba7d24737211",
+    "variety_id": "76538af2-a0d3-4563-b9bb-faf2cd0df505",
+    "region_id": "bc994441-719c-435a-ae67-23eebdf47054",
+    "suitability_score": 82.0,
+    "match_reasoning": "Short-duration rainfed black gram fixes atmospheric nitrogen as an intercrop with pearl millet in sandy-loam eastern Barmer pockets.",
+    "evidence_sources": [
+      "MPUAT Udaipur Dryland Intercropping Trials"
+    ],
+    "data_gaps": [
+      "Vulnerability to severe August dry spells >20 days without supplemental life-saving irrigation"
+    ],
+    "recommended_by": "System",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "e22563c1-fa94-42eb-b4e2-411bf0271d63",
+    "variety_id": "34add6a7-e7bb-47eb-8729-bb35cb58e6be",
+    "region_id": "bc994441-719c-435a-ae67-23eebdf47054",
+    "suitability_score": 91.0,
+    "match_reasoning": "High heat tolerance (5/5) and sandy soil adaptation sustain pollen viability during 45 C June-July sowing windows in western Barmer.",
+    "evidence_sources": [
+      "ICAR-CAZRI Jodhpur Arid Germplasm Evaluation"
+    ],
+    "data_gaps": [
+      "Limited multi-location farmer-field yield data outside research stations"
+    ],
+    "recommended_by": "System",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "2410817b-d90e-4d5c-aed2-42d79bd84e73",
+    "variety_id": "f5765773-ea56-4caa-b499-81ccb5c4b0bd",
+    "region_id": "bc994441-719c-435a-ae67-23eebdf47054",
+    "suitability_score": 96.5,
+    "match_reasoning": "Extra-early 65-day maturity allows grain filling before Thar monsoon withdrawal; deep root system and downy mildew resistance directly address Barmer's 277 mm rainfall ceiling.",
+    "evidence_sources": [
+      "ICAR-AICRP Pearl Millet Jodhpur Trials",
+      "ICRISAT Arid Rajasthan Adoption Survey"
+    ],
+    "data_gaps": [
+      "Long-term micro-nutrient depletion under continuous pearl millet monocropping"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "d0bc7966-bff3-45a8-b169-fb7daccf2fbd",
+    "variety_id": "ac9014e1-53a8-43c5-87fa-136350c12ab9",
+    "region_id": "ae19c245-9f7c-44f1-bbba-126a7c609c10",
+    "suitability_score": 86.0,
+    "match_reasoning": "88-day drought-tolerant sesame diversifies Anantapur's monocropped groundnut landscape on red and black transition soils.",
+    "evidence_sources": [
+      "ICAR-IIOR Sesame Contingency Crop Guidelines"
+    ],
+    "data_gaps": [
+      "Local phyllody disease incidence in Anantapur kharif seasons"
+    ],
+    "recommended_by": "System",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "853fd271-6819-476b-8b9c-ebe3afedcaab",
+    "variety_id": "6304067f-fa99-466f-9ebe-1016c11319fb",
+    "region_id": "ae19c245-9f7c-44f1-bbba-126a7c609c10",
+    "suitability_score": 91.5,
+    "match_reasoning": "Semi-dwarf lodging-resistant finger millet recovers rapidly after mid-season dry spells common in Rayalaseema and resists finger blast.",
+    "evidence_sources": [
+      "UAS Bengaluru AICRP Small Millets Trials",
+      "ANGRAU Anantapur Contingency Crop Plan"
+    ],
+    "data_gaps": [
+      "Performance under consecutive two-year El Nino droughts needs longitudinal tracking"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "e8b50dcf-49c5-45b2-bb62-6e1ab05631fb",
+    "variety_id": "226048b3-a7e8-48db-9538-b566b86fa7b4",
+    "region_id": "ae19c245-9f7c-44f1-bbba-126a7c609c10",
+    "suitability_score": 93.0,
+    "match_reasoning": "Drought-hardy finger millet thrives in Anantapur's red sandy and red loam soils (552 mm rainfall), offering low water demand and high nutritional security.",
+    "evidence_sources": [
+      "TNAU Coimbatore Small Millets Database",
+      "ICAR-IIMR Rainshadow Trials"
+    ],
+    "data_gaps": [
+      "District-specific post-harvest market linkage and dehulling infrastructure data"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "557ec9b4-93ed-4471-a249-bdaf3d689b48",
+    "variety_id": "ac9014e1-53a8-43c5-87fa-136350c12ab9",
+    "region_id": "b05d00c6-8f77-4808-8b83-1883f4023dcd",
+    "suitability_score": 92.5,
+    "match_reasoning": "Bred specifically for Maharashtra rainfed Vertisols (black cotton soils), surviving intermittent dry spells during reproductive stages.",
+    "evidence_sources": [
+      "Dr. PDKV Akola Oilseed Varietal Release",
+      "VNMKV Parbhani Marathwada Field Trials"
+    ],
+    "data_gaps": [
+      "Optimal spacing under intercropping with Marathwada pigeonpea"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "ecec3590-6e59-48ae-b558-e6e944773644",
+    "variety_id": "76538af2-a0d3-4563-b9bb-faf2cd0df505",
+    "region_id": "b05d00c6-8f77-4808-8b83-1883f4023dcd",
+    "suitability_score": 85.5,
+    "match_reasoning": "74-day rainfed black gram fits Marathwada's kharif window on medium black soils and buffers farmers against soybean failure.",
+    "evidence_sources": [
+      "ICAR-IIPR MULLaRP Western Plateau Trials"
+    ],
+    "data_gaps": [
+      "Regional pod-borer pressure under warm September humidity"
+    ],
+    "recommended_by": "System",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "51c3da08-ebe3-481a-bf87-8e217c7a124d",
+    "variety_id": "3c0ef162-46f0-4d0d-b0e6-f9c4321a14d0",
+    "region_id": "b05d00c6-8f77-4808-8b83-1883f4023dcd",
+    "suitability_score": 89.0,
+    "match_reasoning": "Requires minimal residual rabi moisture in Latur's deep black soils and matures in 118 days before severe March heat.",
+    "evidence_sources": [
+      "ICAR-IIWBR Central & Peninsular Wheat Zone Trials"
+    ],
+    "data_gaps": [
+      "Susceptibility to stem rust under rare unseasonal winter rains"
+    ],
+    "recommended_by": "Historical",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "cc1f8fe7-70dd-4a62-a8c7-83d89586c5e1",
+    "variety_id": "451b7f7d-f9ed-4e69-ad10-8f412aa62e02",
+    "region_id": "8424eedd-1577-4c6b-aed5-6287fad60bb0",
+    "suitability_score": 86.5,
+    "match_reasoning": "Drought-hardy rabi linseed leverages residual moisture stored in Gulbarga's Vertisols without requiring winter canal irrigation.",
+    "evidence_sources": [
+      "ICAR-IIOR Linseed Coordinated Trials"
+    ],
+    "data_gaps": [
+      "Lack of cold-pressed oil processing data at Kalaburagi block level"
+    ],
+    "recommended_by": "System",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "c935d47f-6fe5-4c01-96a6-a23d9aa28cbe",
+    "variety_id": "6304067f-fa99-466f-9ebe-1016c11319fb",
+    "region_id": "8424eedd-1577-4c6b-aed5-6287fad60bb0",
+    "suitability_score": 90.0,
+    "match_reasoning": "High drought tolerance (5/5) and red/black soil versatility make GPU-67 a reliable nutri-cereal buffer in Kalaburagi's rainfed uplands.",
+    "evidence_sources": [
+      "UAS Bengaluru Small Millets Coordinated Report",
+      "UAS Raichur Dryland Agronomy Records"
+    ],
+    "data_gaps": [
+      "Adoption metrics on shallow gravelly soils in northern Kalaburagi"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "45aa473f-984a-4e30-b462-ae725b355bd9",
+    "variety_id": "4a3322a2-2fe5-4def-a802-f8d7c36dc5a7",
+    "region_id": "8424eedd-1577-4c6b-aed5-6287fad60bb0",
+    "suitability_score": 79.0,
+    "match_reasoning": "105-day aerobic upland rice performs well in bunded red-loam depressions of Kalaburagi receiving >750 mm seasonal rainfall.",
+    "evidence_sources": [
+      "ICAR-IIRR Aerobic Rice Adaptation Notes"
+    ],
+    "data_gaps": [
+      "Requires supplemental protective irrigation if July-August dry spell exceeds 18 days"
+    ],
+    "recommended_by": "System",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "0f114723-cc08-4084-8e3e-dacea353051f",
+    "variety_id": "34add6a7-e7bb-47eb-8729-bb35cb58e6be",
+    "region_id": "f126aa56-82b8-4dfb-aec2-40a0bb020054",
+    "suitability_score": 94.0,
+    "match_reasoning": "Specifically selected for hyper-arid conditions (<200 mm rainfall), combining 5/5 drought and 5/5 heat tolerance on deep desert sands.",
+    "evidence_sources": [
+      "ICAR-CAZRI Jodhpur",
+      "AICRP Pearl Millet Extreme Arid Trials"
+    ],
+    "data_gaps": [
+      "Seed multiplication rate constraints under severe sandstorm burying"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "94de6e5e-459c-490b-ac8a-f07852be48c1",
+    "variety_id": "f5765773-ea56-4caa-b499-81ccb5c4b0bd",
+    "region_id": "f126aa56-82b8-4dfb-aec2-40a0bb020054",
+    "suitability_score": 95.0,
+    "match_reasoning": "65-day lifecycle completes grain development using just 2-3 monsoon showers, making it the primary food-security cereal for Jaisalmer.",
+    "evidence_sources": [
+      "CCS HAU Hisar & RARI Durgapura Arid Zone Reports"
+    ],
+    "data_gaps": [
+      "Requires community seed storage protection against khapra beetle in desert humidity shifts"
+    ],
+    "recommended_by": "Historical",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "729300ad-17a4-4a06-be96-401a950f7e74",
+    "variety_id": "b9705e8e-a9c5-423e-b9c9-1b4b4066ef41",
+    "region_id": "56ed0c4d-a39d-4f61-aa27-3dec19021bdb",
+    "suitability_score": 84.0,
+    "match_reasoning": "Waterlogging-tolerant mungbean thrives in post-flood alluvial moisture of Dhemaji without pre-harvest sprouting.",
+    "evidence_sources": [
+      "AAU Jorhat Rice-Fallow Pulse Demonstration",
+      "ICAR-IIPR"
+    ],
+    "data_gaps": [
+      "Optimum sowing date window following delayed October flood recession"
+    ],
+    "recommended_by": "System",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "d8686ef3-0952-4586-98e9-797ad0c1003f",
+    "variety_id": "6ad60330-263b-49fe-9690-94920e19a402",
+    "region_id": "56ed0c4d-a39d-4f61-aa27-3dec19021bdb",
+    "suitability_score": 92.0,
+    "match_reasoning": "Tall non-lodging stature and 5/5 flood tolerance withstand recurrent Brahmaputra flash floods and siltation in Dhemaji.",
+    "evidence_sources": [
+      "ICAR-NRRI Cuttack",
+      "Assam Agricultural University Flood-Prone Rice Trials"
+    ],
+    "data_gaps": [
+      "Post-flood sand deposition recovery threshold (>15 cm silt)"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "3a1ef615-d941-42cd-a99b-fef5f3cffe8f",
+    "variety_id": "be360795-1899-43d7-92d3-e1b5c13e7bed",
+    "region_id": "56ed0c4d-a39d-4f61-aa27-3dec19021bdb",
+    "suitability_score": 94.5,
+    "match_reasoning": "SUB1A gene enables survival under 14 days of complete submergence during July-August Brahmaputra flood pulses while preserving high yield.",
+    "evidence_sources": [
+      "IRRI-STRASA Assam Evaluation",
+      "ICAR-NRRI Submergence Trials"
+    ],
+    "data_gaps": [
+      "Stagnant water exceeding 18 days or deep-water (>80 cm) conditions favor taller landraces"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "31ccee3d-7647-4e64-9eff-2415ee46b903",
+    "variety_id": "7a91b998-0600-4f62-978a-a2b0d004f33b",
+    "region_id": "c8ad8488-0edf-4890-b714-41dd9b6695ac",
+    "suitability_score": 91.0,
+    "match_reasoning": "Adapted to 50-100 cm stagnant chaur water depths in Darbhanga where dwarf submergence varieties cannot emerge.",
+    "evidence_sources": [
+      "ANDUAT Ayodhya",
+      "ICAR-IIRR Semi-Deep Water Rice Network"
+    ],
+    "data_gaps": [
+      "Harvesting mechanization constraints in persistent muddy chaur lands"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "88b94914-8faa-4d95-b908-c2cee7f7d283",
+    "variety_id": "f4fc5c63-2e28-4faa-bc6b-ee84e34f4f19",
+    "region_id": "c8ad8488-0edf-4890-b714-41dd9b6695ac",
+    "suitability_score": 93.5,
+    "match_reasoning": "Indigenous Mithila deep-water rice landrace capable of rapid internode elongation in Bagmati-Kamla flood basins.",
+    "evidence_sources": [
+      "NBPGR Eastern Region Landrace Registry",
+      "Dr. RPCAU Pusa Bihar Deepwater Trials"
+    ],
+    "data_gaps": [
+      "Standardized nutrient response curves under zero-chemical cultivation"
+    ],
+    "recommended_by": "Historical",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "fbc422e5-92b6-4dce-a5e8-ae18ff8ec198",
+    "variety_id": "be360795-1899-43d7-92d3-e1b5c13e7bed",
+    "region_id": "c8ad8488-0edf-4890-b714-41dd9b6695ac",
+    "suitability_score": 95.0,
+    "match_reasoning": "Widely validated across north Bihar flash-flood lowlands, regenerating rapidly once Bagmati floodwaters subside.",
+    "evidence_sources": [
+      "ICAR-RCER Patna",
+      "STRASA Bihar On-Farm Participatory Trials"
+    ],
+    "data_gaps": [
+      "Bacterial leaf blight severity during unusually warm late-monsoon flooding"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "d575f235-5dc6-429e-923d-71a3f667dd75",
+    "variety_id": "122f82a8-84c5-4543-9116-ced32ec8f97d",
+    "region_id": "67566b2f-3509-464a-84c4-35992a1bd7de",
+    "suitability_score": 90.0,
+    "match_reasoning": "High tolerance to iron toxicity, flooding, and brackish intrusion in Kuttanad's kole and kayal rice ecosystems.",
+    "evidence_sources": [
+      "KAU Pattambi Varietal Recommendations for Kuttanad"
+    ],
+    "data_gaps": [
+      "Brown planthopper outbreak dynamics under intensified double-cropping"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "0c63d257-1060-4e45-ba7b-aac9b4389686",
+    "variety_id": "e71534b5-99ac-4967-9e53-a50125625da6",
+    "region_id": "67566b2f-3509-464a-84c4-35992a1bd7de",
+    "suitability_score": 83.0,
+    "match_reasoning": "75-day puncha/virippu medicinal rice fits between flood peaks in elevated garden-land fringes of Alappuzha.",
+    "evidence_sources": [
+      "NBPGR Thrissur Medicinal Rice Documentation"
+    ],
+    "data_gaps": [
+      "Low grain yield ceiling requires premium GI-linked value chain pricing"
+    ],
+    "recommended_by": "Historical",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "993ac889-d501-4e8a-a431-e9b670e34b28",
+    "variety_id": "4c5f1806-3774-482b-b545-95389b60b316",
+    "region_id": "67566b2f-3509-464a-84c4-35992a1bd7de",
+    "suitability_score": 96.0,
+    "match_reasoning": "5/5 flood and 5/5 salinity tolerance align directly with Kuttanad below-sea-level submerged acid-sulfate and brackish tidal fields.",
+    "evidence_sources": [
+      "KAU RARS Kumarakom & Vyttila Research Station",
+      "NBPGR Thrissur"
+    ],
+    "data_gaps": [
+      "Labor cost and bund breach vulnerability during extreme southwest monsoon surges"
+    ],
+    "recommended_by": "Historical",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "46bc4ce2-d4b0-4703-8bf3-443cc3a3a21c",
+    "variety_id": "7a91b998-0600-4f62-978a-a2b0d004f33b",
+    "region_id": "2589563c-a9ad-4106-90c6-eb3e0e741510",
+    "suitability_score": 93.0,
+    "match_reasoning": "Thrives in Gandak floodplain depressions (50-100 cm stagnant water) with strong stems resisting lodging.",
+    "evidence_sources": [
+      "ICAR-IIRR Deepwater Coordinated Trials",
+      "BAU Sabour Floodplain Report"
+    ],
+    "data_gaps": [
+      "Seed purity maintenance in farmer-saved seed chains across blocks"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "93d3d12a-3809-498a-8793-cae76ad2e388",
+    "variety_id": "7a2fd6e0-0eb4-4188-965a-4cdbe0cc7725",
+    "region_id": "2589563c-a9ad-4106-90c6-eb3e0e741510",
+    "suitability_score": 89.5,
+    "match_reasoning": "Adjacent Tarai agro-ecology and silty alluvial soils match Kalanamak's native habitat, tolerating shallow flooding (4/5) with high market premium.",
+    "evidence_sources": [
+      "NBPGR Tarai Landrace Survey",
+      "ICAR-IIRR Aromatic Rice Compendium"
+    ],
+    "data_gaps": [
+      "Lodging risk if nitrogen fertilizer exceeds traditional organic levels"
+    ],
+    "recommended_by": "Historical",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "8838a040-4ca0-43db-a241-bcc3f5a01b48",
+    "variety_id": "be360795-1899-43d7-92d3-e1b5c13e7bed",
+    "region_id": "2589563c-a9ad-4106-90c6-eb3e0e741510",
+    "suitability_score": 92.5,
+    "match_reasoning": "Provides reliable flood recovery in medium-lowland tracts prone to 10-14 day Gandak overflow.",
+    "evidence_sources": [
+      "ICAR-RCER Patna Flood-Resilient Rice Rollout"
+    ],
+    "data_gaps": [
+      "Yield variability when submergence occurs at reproductive panicle-initiation stage"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "c7b45102-fbab-42d0-b410-d17d66464652",
+    "variety_id": "b9705e8e-a9c5-423e-b9c9-1b4b4066ef41",
+    "region_id": "8408ed06-8830-40ee-80de-b8ee27f9dd40",
+    "suitability_score": 87.0,
+    "match_reasoning": "Humid-adapted mungbean thrives in Morigaon's post-flood rice-fallow residual moisture with strong MYMV resistance.",
+    "evidence_sources": [
+      "AAU Jorhat Pulse Adaptation Trials",
+      "ICAR-IIPR"
+    ],
+    "data_gaps": [
+      "Pod-borer management protocols for organic smallholder plots"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "09467882-30da-4244-a164-24e858571b07",
+    "variety_id": "6ad60330-263b-49fe-9690-94920e19a402",
+    "region_id": "8408ed06-8830-40ee-80de-b8ee27f9dd40",
+    "suitability_score": 94.0,
+    "match_reasoning": "Native adaptation to Assam riverine floodplains delivers strong 5/5 submergence endurance and robust tillering post-flood.",
+    "evidence_sources": [
+      "AAU Jorhat Regional Agricultural Research Station Shillongani"
+    ],
+    "data_gaps": [
+      "Grain shattering losses if harvesting is delayed past physiological maturity"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "204e3c1c-4bbc-40d5-9178-e8ece2807d62",
+    "variety_id": "f4fc5c63-2e28-4faa-bc6b-ee84e34f4f19",
+    "region_id": "8408ed06-8830-40ee-80de-b8ee27f9dd40",
+    "suitability_score": 88.5,
+    "match_reasoning": "Long-duration deepwater rice tolerates prolonged Kopili river backwater stagnation in low-lying beels.",
+    "evidence_sources": [
+      "ICAR-NRRI Eastern Flooded Basin Germplasm Records"
+    ],
+    "data_gaps": [
+      "Lack of updated molecular marker characterization for Assam-adapted Getu ecotypes"
+    ],
+    "recommended_by": "Historical",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "6e0661fb-94ea-43d6-8f30-bff8a3abb0ee",
+    "variety_id": "7fb71821-a4a6-4b28-b58b-0e6cec66cf46",
+    "region_id": "400e08cf-fb87-4717-9f9f-091e249667f3",
+    "suitability_score": 93.0,
+    "match_reasoning": "High salinity (4/5), drought (4/5), and heat (4/5) tolerance match Bhavnagar's brackish coastal black-saline soils.",
+    "evidence_sources": [
+      "SDAU Sardarkrushinagar",
+      "ICAR-CSSRI Bhal Coastal Salinity Trials"
+    ],
+    "data_gaps": [
+      "Soil EC thresholds above 10 dS/m reduce stand establishment without gypsum amendment"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "aab717f7-2eac-4f7b-8d00-13b793eb81a6",
+    "variety_id": "761921b1-ca2f-4f12-ae17-bd10caaaf548",
+    "region_id": "400e08cf-fb87-4717-9f9f-091e249667f3",
+    "suitability_score": 91.5,
+    "match_reasoning": "Saurashtra-bred pearl millet withstands coastal salinity (3/5) and hot dry winds during grain filling.",
+    "evidence_sources": [
+      "JAU Jamnagar Pearl Millet Research Station"
+    ],
+    "data_gaps": [
+      "Salt-spray leaf scorching frequency in immediate tidal zones (<2 km from coast)"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "211c6fbf-dd5e-4896-89ec-eac2cadc3507",
+    "variety_id": "051a3b0c-c91f-4492-a199-80a1ab0e900c",
+    "region_id": "400e08cf-fb87-4717-9f9f-091e249667f3",
+    "suitability_score": 88.0,
+    "match_reasoning": "5/5 salt-tolerant bread wheat sustains yields in Bhavnagar's Bhal region irrigated with moderately saline groundwater.",
+    "evidence_sources": [
+      "ICAR-CSSRI Karnal Multi-Location Salinity Trials"
+    ],
+    "data_gaps": [
+      "Requires supplemental 1-2 winter irrigations compared to traditional Bhalia durum wheat"
+    ],
+    "recommended_by": "System",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "f114f985-8eab-4485-afa6-10a5b0c6e538",
+    "variety_id": "6ad60330-263b-49fe-9690-94920e19a402",
+    "region_id": "e0101b94-ebf7-4181-bd0e-7707f0f1da0e",
+    "suitability_score": 95.0,
+    "match_reasoning": "Proven coastal saline-submergence performer in Canning Town trials, tolerating cyclonic saltwater ingress and deep stagnant water.",
+    "evidence_sources": [
+      "ICAR-CSSRI Canning Town",
+      "ICAR-NRRI Coastal Salinity Network"
+    ],
+    "data_gaps": [
+      "Seed viability decline under high coastal monsoon storage humidity"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "fc4f3849-f8cf-423b-9fe2-c7f301219914",
+    "variety_id": "f4fc5c63-2e28-4faa-bc6b-ee84e34f4f19",
+    "region_id": "e0101b94-ebf7-4181-bd0e-7707f0f1da0e",
+    "suitability_score": 91.0,
+    "match_reasoning": "Traditional Bengal coastal/deepwater landrace tolerates 4/5 salinity and 5/5 waterlogging in embanked Sundarbans polders.",
+    "evidence_sources": [
+      "NBPGR Kolkata & Vrihi Folk Rice Documentation"
+    ],
+    "data_gaps": [
+      "Quantitative yield stability across post-cyclone hyper-saline years (>12 dS/m)"
+    ],
+    "recommended_by": "Historical",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "8a5a440e-4de6-450a-a42a-d019aaff4f04",
+    "variety_id": "4c5f1806-3774-482b-b545-95389b60b316",
+    "region_id": "e0101b94-ebf7-4181-bd0e-7707f0f1da0e",
+    "suitability_score": 94.5,
+    "match_reasoning": "5/5 salinity and 5/5 flood tolerance directly match tidal brackish inundation (EC 6-12 dS/m) across Sundarbans islands.",
+    "evidence_sources": [
+      "ICAR-CSSRI Canning Town Regional Research Station",
+      "Vrihi Sundarbans Trials"
+    ],
+    "data_gaps": [
+      "Photoperiod sensitivity adjustments when shifting between 9 N and 22 N latitude"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "22603642-07bb-414c-a539-5f7604c473eb",
+    "variety_id": "122f82a8-84c5-4543-9116-ced32ec8f97d",
+    "region_id": "2962b8cc-6838-4011-bf76-7ce9d7dbb1d7",
+    "suitability_score": 91.0,
+    "match_reasoning": "4/5 salinity and 4/5 flood tolerance align with Krishna delta tail-end coastal paddy lands affected by seawater intrusion and cyclone submergence.",
+    "evidence_sources": [
+      "ICAR-IIRR AICRIP Coastal Saline Trials",
+      "ANGRAU Machilipatnam Rice Station"
+    ],
+    "data_gaps": [
+      "Consumer preference shift toward fine-grain white rice vs red pericarp in local Andhra markets"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "1284c2ba-1ca5-4aa6-a155-aab0746689e0",
+    "variety_id": "4c5f1806-3774-482b-b545-95389b60b316",
+    "region_id": "2962b8cc-6838-4011-bf76-7ce9d7dbb1d7",
+    "suitability_score": 89.5,
+    "match_reasoning": "Offers unmatched 5/5 salinity endurance for heavily salt-affected aquaculture-adjacent paddy belts in coastal Krishna.",
+    "evidence_sources": [
+      "ICAR-CSSRI & ICAR-IIRR Coastal Germplasm Exchange Reports"
+    ],
+    "data_gaps": [
+      "Tall stature (>140 cm) increases lodging risk during November coastal cyclones"
+    ],
+    "recommended_by": "System",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "fa7c3baf-9a44-4a05-87ed-f7147584d823",
+    "variety_id": "226048b3-a7e8-48db-9538-b566b86fa7b4",
+    "region_id": "3afd81c8-2e66-40f5-9fe3-75bdd38309a9",
+    "suitability_score": 89.0,
+    "match_reasoning": "5/5 drought tolerance and red-sandy adaptation suit Ramanathapuram's rain-fed coastal plains suffering concurrent salinity and moisture deficit.",
+    "evidence_sources": [
+      "TNAU Ramanathapuram Coastal Research Station",
+      "MSSRF Dryland Millet Program"
+    ],
+    "data_gaps": [
+      "Tolerance limits under severely sodic tank-bed soils (pH >9.0)"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "43601375-55bc-4482-9d25-4386820803bb",
+    "variety_id": "122f82a8-84c5-4543-9116-ced32ec8f97d",
+    "region_id": "3afd81c8-2e66-40f5-9fe3-75bdd38309a9",
+    "suitability_score": 88.0,
+    "match_reasoning": "4/5 salinity and 4/5 flood endurance buffer coastal Ramanathapuram paddy tanks during northeast monsoon cyclonic deluges and brackish groundwater use.",
+    "evidence_sources": [
+      "TNAU Coastal Rice Screening Network",
+      "KAU Pattambi"
+    ],
+    "data_gaps": [
+      "Performance under erratic tank-filling schedules (<60 days standing water)"
+    ],
+    "recommended_by": "System",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "e4a85ebb-cbca-4534-a349-01b99ebc3d6b",
+    "variety_id": "6ad60330-263b-49fe-9690-94920e19a402",
+    "region_id": "4cab8ee7-8988-4feb-ab26-541bb0b7a1d0",
+    "suitability_score": 95.5,
+    "match_reasoning": "5/5 salinity and 5/5 flood resilience excel in Khulna's estuarine tidal floodplains subjected to dry-season soil salinization and monsoon flooding.",
+    "evidence_sources": [
+      "ICAR-NRRI Coastal Salinity Trials",
+      "Sundarbans Transboundary Agroecology Studies"
+    ],
+    "data_gaps": [
+      "Cross-border varietal registration and seed exchange protocol gaps"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "c4cb3171-9c85-48e5-b2dd-dffcb13d594d",
+    "variety_id": "4c5f1806-3774-482b-b545-95389b60b316",
+    "region_id": "4cab8ee7-8988-4feb-ab26-541bb0b7a1d0",
+    "suitability_score": 94.0,
+    "match_reasoning": "Ideal biological match for rice-shrimp rotational polders in Khulna experiencing 6-10 dS/m brackish water salinity.",
+    "evidence_sources": [
+      "ICAR-CSSRI Canning Town",
+      "KAU Pokkali Agroecosystem Studies"
+    ],
+    "data_gaps": [
+      "Localized pest spectrum differences in transboundary estuarine ghers"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "6ff34e6b-d4d8-4d70-8ac2-f0b2429d4459",
+    "variety_id": "987fe825-fbc2-48dd-a1b2-33ba1c440333",
+    "region_id": "08eb0fc3-13d7-4133-9c28-9e5d39aa464a",
+    "suitability_score": 92.0,
+    "match_reasoning": "Combines 5/5 drought, 5/5 salinity, and 4/5 heat tolerance for Churu's arid mustard belt irrigated with brackish groundwater.",
+    "evidence_sources": [
+      "ICAR-CSSRI Karnal",
+      "ICAR-DRMR Bharatpur Arid Mustard Network"
+    ],
+    "data_gaps": [
+      "Frost injury risk during rare January sub-zero cold waves in northern Churu"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "f28f8482-5067-4050-b577-3f57cee84476",
+    "variety_id": "f5305261-7a57-4fdf-a86e-70a4326aaf7f",
+    "region_id": "08eb0fc3-13d7-4133-9c28-9e5d39aa464a",
+    "suitability_score": 93.5,
+    "match_reasoning": "5/5 terminal heat tolerance and sandy soil affinity safeguard rabi wheat grain filling against early March hot loo winds in Churu.",
+    "evidence_sources": [
+      "RARI Durgapura Heat Tolerance Trials",
+      "ICAR-IIWBR"
+    ],
+    "data_gaps": [
+      "Groundwater salinity escalation in deep tubewell-irrigated Churu pockets"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "45eac179-b561-477a-b41e-35dfe6a823e5",
+    "variety_id": "c7757d4c-bd6a-4240-a13f-af7bbac5f717",
+    "region_id": "d90a8597-b552-401b-ada1-d9d967f62c73",
+    "suitability_score": 94.0,
+    "match_reasoning": "Bred in neighboring Tikamgarh (Bundelkhand), JTS-8 combines 5/5 heat tolerance and red-sandy/black soil adaptability for Banda's scorching summers.",
+    "evidence_sources": [
+      "JNKVV Tikamgarh Bundelkhand Oilseed Trials",
+      "ICAR-IIOR"
+    ],
+    "data_gaps": [
+      "Waterlogging sensitivity if rare intense July cloudbursts flood flat black soils"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "a371687c-83a6-43de-8de1-15c913dd6bc7",
+    "variety_id": "6489a80c-7684-4354-80b4-c6e99aaaeeab",
+    "region_id": "d90a8597-b552-401b-ada1-d9d967f62c73",
+    "suitability_score": 93.0,
+    "match_reasoning": "5/5 heat-tolerant mungbean sustains pollen fertility and pod set at 42 C in Bundelkhand's post-rabi zaid and early kharif windows.",
+    "evidence_sources": [
+      "ICAR-IIPR Kanpur Bundelkhand Heat-Tolerant Pulse Mission"
+    ],
+    "data_gaps": [
+      "Requires 2-3 life-saving irrigations during April-May peak heatwaves"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "7f39f97c-0815-4e13-9207-92605725d2e6",
+    "variety_id": "e669cbc8-3ad2-4f8e-b197-d3b708195619",
+    "region_id": "d90a8597-b552-401b-ada1-d9d967f62c73",
+    "suitability_score": 90.0,
+    "match_reasoning": "5/5 drought tolerance and 4/5 heat resilience enable dependable rainfed wheat production on Bundelkhand's moisture-retentive mar and kabar soils.",
+    "evidence_sources": [
+      "ICAR-IIWBR Central Zone Rainfed Wheat Archive"
+    ],
+    "data_gaps": [
+      "Lower yield ceiling than irrigated semi-dwarfs where canal water is assured"
+    ],
+    "recommended_by": "Historical",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "62eb7a49-c796-4335-a020-bf01abcc218a",
+    "variety_id": "c7757d4c-bd6a-4240-a13f-af7bbac5f717",
+    "region_id": "e7fdc1bb-4dc5-433b-b8a4-69f0013610ac",
+    "suitability_score": 90.5,
+    "match_reasoning": "5/5 heat and 4/5 drought resilience suit Wardha's hot semi-arid Vertisol plains, offering a low-risk oilseed alternative to cotton.",
+    "evidence_sources": [
+      "ICAR-IIOR Vidarbha Dryland Sesame Evaluation"
+    ],
+    "data_gaps": [
+      "Market price volatility compared to MSP-supported soybean and cotton"
+    ],
+    "recommended_by": "System",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "de5573aa-a325-4007-b918-a697a49baeb8",
+    "variety_id": "6489a80c-7684-4354-80b4-c6e99aaaeeab",
+    "region_id": "e7fdc1bb-4dc5-433b-b8a4-69f0013610ac",
+    "suitability_score": 89.0,
+    "match_reasoning": "64-day heat-tolerant mungbean fits Wardha's early monsoon and summer heat windows with strong MYMV resistance on black cotton soils.",
+    "evidence_sources": [
+      "ICAR-IIPR & PDKV Akola Pulse Agronomy Reports"
+    ],
+    "data_gaps": [
+      "Pod-shattering losses if pre-monsoon showers hit mature summer pods"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "62142309-86ab-41f2-95e4-6bdb238f18c0",
+    "variety_id": "34add6a7-e7bb-47eb-8729-bb35cb58e6be",
+    "region_id": "5bc49bee-c781-430d-be87-2057db1ee15a",
+    "suitability_score": 95.0,
+    "match_reasoning": "5/5 heat and 5/5 drought tolerance preserve seed set in Bikaner's extreme summer canopy heat (>45 C) on desert sandy soils.",
+    "evidence_sources": [
+      "ICAR-CAZRI & SKRAU Bikaner Arid Research Trials"
+    ],
+    "data_gaps": [
+      "Bird damage concentration on isolated early-maturing millet plots"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "4cf3d653-f375-4f8b-9923-33aa81894b21",
+    "variety_id": "051a3b0c-c91f-4492-a199-80a1ab0e900c",
+    "region_id": "5bc49bee-c781-430d-be87-2057db1ee15a",
+    "suitability_score": 88.5,
+    "match_reasoning": "5/5 salinity and 4/5 heat tolerance support wheat cultivation in Indira Gandhi Canal command areas of Bikaner suffering secondary waterlogging-salinity.",
+    "evidence_sources": [
+      "ICAR-CSSRI Canal Command Salinity Rehabilitation Trials"
+    ],
+    "data_gaps": [
+      "Late-sown heat penalty if sowing is delayed past November 25"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "433c7bf9-06e3-43c4-ad4d-5192c1c31ad3",
+    "variety_id": "2076135f-b581-48c5-922d-f7943aa1a149",
+    "region_id": "63bb9ffa-e065-49b0-bf0c-4dc49770409b",
+    "suitability_score": 82.5,
+    "match_reasoning": "98-day cold-hardy short-duration millet matures within Ladakh's brief summer growing window under low snowmelt water availability.",
+    "evidence_sources": [
+      "ICAR-VPKAS Hill Millets Catalog"
+    ],
+    "data_gaps": [
+      "Limited farmer familiarity and threshing equipment in Leh district"
+    ],
+    "recommended_by": "System",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "e875c0d7-592c-47cd-8fe0-a272ba94313f",
+    "variety_id": "e2cfddd0-aec1-480c-be37-e858ae3caeac",
+    "region_id": "63bb9ffa-e065-49b0-bf0c-4dc49770409b",
+    "suitability_score": 87.0,
+    "match_reasoning": "5/5 cold tolerance and 4/5 drought endurance fit Leh's high-altitude arid snowmelt-irrigated terraces (34 N, 102 mm rainfall).",
+    "evidence_sources": [
+      "ICAR-VPKAS Almora",
+      "DIHAR-DRDO Leh High-Altitude Crop Adaptation Notes"
+    ],
+    "data_gaps": [
+      "Extreme altitude (>3300 m) may extend maturity beyond Leh's 140-day frost-free window in upper valleys"
+    ],
+    "recommended_by": "System",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "682b5f4e-5198-4d0f-9da8-fe2d5afc130e",
+    "variety_id": "2076135f-b581-48c5-922d-f7943aa1a149",
+    "region_id": "c4720bbe-c0b5-48bc-9ecb-4c3c9f8eca6f",
+    "suitability_score": 93.0,
+    "match_reasoning": "5/5 cold and 4/5 drought tolerance align with Shimla's rainfed kharif mountain slopes, maturing cleanly before early October frost.",
+    "evidence_sources": [
+      "ICAR-VPKAS & ICAR-IIMR Himalayan Small Millets Network"
+    ],
+    "data_gaps": [
+      "Monkey and wild boar crop raiding intensity on outer hill terraces"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "8aabfaa1-402e-46e4-8f27-41e83073506f",
+    "variety_id": "e2cfddd0-aec1-480c-be37-e858ae3caeac",
+    "region_id": "c4720bbe-c0b5-48bc-9ecb-4c3c9f8eca6f",
+    "suitability_score": 96.0,
+    "match_reasoning": "Specifically bred for Northern Hills Zone rainfed terraces (1000-2200 m), delivering 5/5 cold tolerance and complete stripe-rust resistance.",
+    "evidence_sources": [
+      "ICAR-VPKAS Almora",
+      "CSK HPKV Palampur & Shimla Hill Wheat Trials"
+    ],
+    "data_gaps": [
+      "Requires timely October sowing to capture residual monsoon soil moisture"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "278973f1-8f46-4606-a025-779072de3a31",
+    "variety_id": "e2cfddd0-aec1-480c-be37-e858ae3caeac",
+    "region_id": "b37c65fd-2c45-4feb-8448-78703c4b60b5",
+    "suitability_score": 91.5,
+    "match_reasoning": "5/5 cold tolerance withstands sub-zero Kashmir winter snow cover and delivers high-zinc, rust-resistant wheat on Karewa uplands.",
+    "evidence_sources": [
+      "ICAR-IIWBR Northern Hills Zone Coordinated Trials",
+      "SKUAST-K"
+    ],
+    "data_gaps": [
+      "Optimal drainage management in low-lying clay-loam valley basins"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  },
+  {
+    "id": "26dc9e95-70e4-4073-9a08-4afde6d4a748",
+    "variety_id": "c7c929f2-f0cd-4fcc-b9e2-3c9debc70d1b",
+    "region_id": "b37c65fd-2c45-4feb-8448-78703c4b60b5",
+    "suitability_score": 97.0,
+    "match_reasoning": "Developed by SKUAST-Kashmir specifically for Srinagar and valley wetlands (1500-1850 m), offering 5/5 cold tolerance and blast resistance.",
+    "evidence_sources": [
+      "SKUAST-Kashmir MRCFC Khudwani",
+      "ICAR-IIRR Temperate Rice Trials"
+    ],
+    "data_gaps": [
+      "Grain sterility risk if cold spells (<10 C) coincide with booting above 1900 m"
+    ],
+    "recommended_by": "Expert",
+    "created_at": "2026-11-28T08:13:22.760823+00:00",
+    "provenance": "legacy",
+    "modeled_basis": null
+  }
+]

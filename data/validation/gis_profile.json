@@ -1,0 +1,23 @@
+{
+  "components_present": {
+    "shp": false,
+    "shx": true,
+    "dbf": true,
+    "prj": true,
+    "cpg": true
+  },
+  "complete_shapefile_set": false,
+  "geometry_inspection_status": "blocked: output.shp is missing",
+  "crs_wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.017453292519943295]]",
+  "geometry_type": "",
+  "feature_count": "",
+  "identifier_fields": [
+    "objectid",
+    "statecode",
+    "statename",
+    "state_ut",
+    "distcode"
+  ],
+  "invalid_geometries": "",
+  "dbf_attribute_rows": 693
+}

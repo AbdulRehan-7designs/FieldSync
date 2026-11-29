@@ -1,0 +1,17 @@
+{
+  "field_mapping_rows": 109,
+  "confidence_counts": {
+    "high": 13,
+    "low": 86,
+    "medium": 10
+  },
+  "source_columns_without_a_canonical_table": 0,
+  "unit_conversions_left_unresolved": 79,
+  "final_datasets_created": [
+    "sources.csv"
+  ],
+  "processed_datasets_created": [
+    "crop_recommendation_reference.csv"
+  ],
+  "final_import_blocked": true
+}

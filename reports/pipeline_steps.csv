@@ -1,0 +1,19 @@
+step,source,input_rows,output_rows,rows_rejected,note
+raw_hash_verification,data/raw,12,13,0,Expected files checked against baselines; additional files are recorded separately.
+additional_source_intake,unregistered files under data/raw,232,1,0,Additional tabular sources are profiled only; no rows are accepted for canonical output.
+variety_evidence_review,additional variety-evidence candidate files,232,232,0,Every candidate row remains pending human source verification; no row is discarded.
+recover_xls,datafile.xls,2480,2480,0,"Method=xlrd tolerant BIFF read; rows vs earlier=0; No row-count difference from the earlier tolerant read; CSV extraction does not preserve workbook formatting/formula definitions, and corrupt-stream completeness remains unverified."
+recover_xls,datafile (1).xls,7956,7956,0,"Method=xlrd tolerant BIFF read; rows vs earlier=0; No row-count difference from the earlier tolerant read; CSV extraction does not preserve workbook formatting/formula definitions, and corrupt-stream completeness remains unverified."
+recover_xls,datafile (2).xls,8680,8680,0,"Method=xlrd tolerant BIFF read; rows vs earlier=0; No row-count difference from the earlier tolerant read; CSV extraction does not preserve workbook formatting/formula definitions, and corrupt-stream completeness remains unverified."
+profile_sources,all readable tabular inputs,34966,133,0,Input rows are profiled into one output row per source field; no data rows removed.
+source_grain_audit,expected and additional tabular sources,14,14,0,"Additional files remain profile-only until provenance, grain, and mappings are reviewed."
+district_crosswalk,district name rows in available sources,32486,1487,0,One crosswalk row per distinct source name; source_record_count preserves all grouped observations. No fuzzy matches were accepted.
+crop_registry_and_aliases,yield and crop recommendation labels,10120,68,0,Aggregated repeated labels to source-scoped crop IDs; exact overlaps remain separate; four user-requested aliases are proposed only.
+crop_requirement_reference,Crop_recommendation.csv,2200,154,0,Aggregated by exact raw label and numeric feature (2200 input rows -> label/feature quantiles); labels and source values are not rewritten.
+units_registry,numeric columns in all available source datasets,80,80,0,One row per numeric source field; no unit conversions were applied.
+yield_duplicate_audit,india_rainfall_crop_yield_2014_2024.csv,7920,4033,0,Output includes every row belonging to a repeated candidate-key group; source rows are not deleted.
+dictionary_assessment,DATA_DICTIONARY (1).csv,48,48,0,One output row per dictionary field; exact/fuzzy/semantic candidates are review-only.
+gis_bundle_inspection,output GIS bundle,693,1,0,DBF attributes inspected; geometry validation withheld because output.shp is missing.
+human_decision_register,unit/geography/crop/GIS/recovery audits,1567,362,0,Every unknown unit and unresolved geography/crop/recovery topic has options and a recommendation.
+source_quality_summary,all readable tabular inputs,34966,10,0,"Summarized nulls, exact duplicates, date parsing, matching, and validation blockers; no rows removed."
+decision_file_integrity,unknown-unit rows plus geography/crop/GIS/recovery reviews,1567,363,0,All review items are explicitly recorded with options and recommendations.

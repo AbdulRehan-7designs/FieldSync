@@ -1,0 +1,35 @@
+crop_id,canonical_name,scientific_name,source,record_kind,normalized_label_key
+075f91d4-fb2b-50d8-8f68-102363eff0b6,finger millet,,user-provided example,proposed_alias_target_not_approved,finger millet
+834dd5ee-065a-5d96-9873-5d669c3fb7d9,pearl millet,,user-provided example,proposed_alias_target_not_approved,pearl millet
+a5c473c3-2281-553b-a78a-1e238d8fb574,rice,,user-provided example,proposed_alias_target_not_approved,rice
+ed0fb7e4-c752-51bf-a639-cdf8243c4b0c,sorghum,,user-provided example,proposed_alias_target_not_approved,sorghum
+8a4b43e0-b6cf-5055-8926-ad52a3a38c62,apple,,Crop_recommendation.csv,source_label_pending_taxonomy,apple
+8c74cdad-0350-5a85-bf3e-46533a0bf6ea,banana,,Crop_recommendation.csv,source_label_pending_taxonomy,banana
+8f2f6e45-4fe3-5935-8043-159e6065d70d,Barley,,india_rainfall_crop_yield_2014_2024.csv,source_label_pending_taxonomy,barley
+91251f2a-8f2c-59b8-88fe-5ec0ea425355,blackgram,,Crop_recommendation.csv,source_label_pending_taxonomy,blackgram
+c1456091-1c9d-5c0d-8deb-b0f8d61c5dfd,chickpea,,Crop_recommendation.csv,source_label_pending_taxonomy,chickpea
+9a1656ad-ebbb-5723-bb8c-d0f55c55cf91,coconut,,Crop_recommendation.csv,source_label_pending_taxonomy,coconut
+5746cd03-b722-5f6a-aab8-032ffc144482,coffee,,Crop_recommendation.csv,source_label_pending_taxonomy,coffee
+3c5fa5d5-0bde-5d36-a4c7-90313f32ac6a,cotton,,Crop_recommendation.csv,source_label_pending_taxonomy,cotton
+4881c819-b60b-510d-8911-50287c3bd341,Cotton,,india_rainfall_crop_yield_2014_2024.csv,source_label_pending_taxonomy,cotton
+c36afa14-080a-52f3-a514-6c2405781c5f,grapes,,Crop_recommendation.csv,source_label_pending_taxonomy,grapes
+8faa5cd4-fe7c-5d93-a1ee-c8fab124e0cd,jute,,Crop_recommendation.csv,source_label_pending_taxonomy,jute
+d395034f-2120-5e12-bb07-f57d4812e28d,kidneybeans,,Crop_recommendation.csv,source_label_pending_taxonomy,kidneybeans
+9cdca9fd-64f1-5b47-837c-d0e8a1449a70,lentil,,Crop_recommendation.csv,source_label_pending_taxonomy,lentil
+6a8e419b-cb73-53a9-8146-df5a7cb9590c,maize,,Crop_recommendation.csv,source_label_pending_taxonomy,maize
+903b93d9-aa3f-5734-b5df-103c0b8b3aae,Maize,,india_rainfall_crop_yield_2014_2024.csv,source_label_pending_taxonomy,maize
+2bd78be5-7cc0-5924-a1a2-0a2949d32680,mango,,Crop_recommendation.csv,source_label_pending_taxonomy,mango
+437304c9-51b6-5410-a7ec-a1e501306099,Millets,,india_rainfall_crop_yield_2014_2024.csv,source_label_pending_taxonomy,millets
+d4378334-d81d-5f93-b736-6f4306da4ca3,mothbeans,,Crop_recommendation.csv,source_label_pending_taxonomy,mothbeans
+040b368d-74ae-549a-a405-8fd67f2bbbcf,mungbean,,Crop_recommendation.csv,source_label_pending_taxonomy,mungbean
+be49b5f1-7074-5327-8be8-c7663b985d20,muskmelon,,Crop_recommendation.csv,source_label_pending_taxonomy,muskmelon
+79a03c21-c44f-5593-b9f8-1c09e8607917,orange,,Crop_recommendation.csv,source_label_pending_taxonomy,orange
+f2a13293-fe67-50c6-b568-2612bc4bee91,papaya,,Crop_recommendation.csv,source_label_pending_taxonomy,papaya
+80098169-d2c9-5f85-a3bf-3fbe5fda63d4,pigeonpeas,,Crop_recommendation.csv,source_label_pending_taxonomy,pigeonpeas
+e3b89f8e-8b12-5fb6-9d92-1be56226172c,pomegranate,,Crop_recommendation.csv,source_label_pending_taxonomy,pomegranate
+4a5307e3-cdde-5bbc-9e10-7975ae94f487,Pulses,,india_rainfall_crop_yield_2014_2024.csv,source_label_pending_taxonomy,pulses
+1d56b1fb-353b-5197-9caa-913bd01bcdc6,rice,,Crop_recommendation.csv,source_label_pending_taxonomy,rice
+821d3603-d732-5e4f-9cf4-ff74a8aa358e,Rice,,india_rainfall_crop_yield_2014_2024.csv,source_label_pending_taxonomy,rice
+bcceb227-e1d0-5b7d-b538-4533da40bc98,Sugarcane,,india_rainfall_crop_yield_2014_2024.csv,source_label_pending_taxonomy,sugarcane
+5e539032-027e-542d-8939-e3aa54df17b0,watermelon,,Crop_recommendation.csv,source_label_pending_taxonomy,watermelon
+5a68194a-b54c-513d-ae0a-ed6848559734,Wheat,,india_rainfall_crop_yield_2014_2024.csv,source_label_pending_taxonomy,wheat

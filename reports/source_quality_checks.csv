@@ -1,0 +1,11 @@
+source,rows,columns,total_cells,null_cells,missing_value_rate_pct,exact_duplicate_rows,invalid_date_values_in_date_fields,notes
+Crop_recommendation.csv,2200,8,17600,0,0.0,0,0,
+DATA_DICTIONARY (1).csv,48,12,576,24,4.166667,0,0,"Dictionary metadata, not observation records."
+datafile (1).xls,7956,7,55692,0,0.0,0,0,
+datafile (2).xls,8680,7,60760,0,0.0,0,0,
+datafile.xls,2480,7,17360,0,0.0,0,0,
+district wise rainfall normal.csv,641,19,12179,0,0.0,0,0,
+fieldsync_salinity_focused_dataset.csv,232,24,5568,1001,17.97773,0,0,
+india_rainfall_crop_yield_2014_2024.csv,7920,17,134640,0,0.0,0,0,
+output.dbf,693,13,9009,196,2.175602,0,0,Attribute table only; spatial validity not tested.
+rainfall in india 1901-2015.csv,4116,19,78204,134,0.171347,0,0,

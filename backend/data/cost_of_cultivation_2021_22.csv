@@ -1,0 +1,188 @@
+year,state_name,crop_name,cul_cost_c2
+2021-22,Andhra Pradesh,Paddy,103587.75
+2021-22,Assam,Paddy,57648.31
+2021-22,Bihar,Paddy,54310.62
+2021-22,Chhattisgarh,Paddy,61502.08
+2021-22,Gujarat,Paddy,69406.36
+2021-22,Jharkhand,Paddy,62415.28
+2021-22,Karnataka,Paddy,94059.5
+2021-22,Kerala,Paddy,100909.98
+2021-22,Madhya Pradesh,Paddy,63707.36
+2021-22,Maharashtra,Paddy,93348.86
+2021-22,Odisha,Paddy,71291.08
+2021-22,Tamil Nadu,Paddy,88380.14
+2021-22,Telangana,Paddy,113266.74
+2021-22,West Bengal,Paddy,74657.27
+2021-22,Andhra Pradesh,Maize,102848.16
+2021-22,Bihar,Maize,64075.15
+2021-22,Gujarat,Maize,66225.8
+2021-22,Jharkhand,Maize,67386.21
+2021-22,Karnataka,Maize,66073.68
+2021-22,Madhya Pradesh,Maize,50377.46
+2021-22,Maharashtra,Maize,92343.15
+2021-22,Odisha,Maize,60669.35
+2021-22,Tamil Nadu,Maize,82616.67
+2021-22,Telangana,Maize,96049.49
+2021-22,Andhra Pradesh,Jowar,98398.7
+2021-22,Karnataka,Jowar,41914.11
+2021-22,Madhya Pradesh,Jowar,40035.8
+2021-22,Maharashtra,Jowar,51536.95
+2021-22,Tamil Nadu,Jowar,54918.32
+2021-22,Gujarat,Bajra,68296.5
+2021-22,Maharashtra,Bajra,72926.49
+2021-22,Karnataka,Ragi,65276.81
+2021-22,Odisha,Ragi,41292.94
+2021-22,Bihar,Wheat,61055.5
+2021-22,Chhattisgarh,Wheat,43167.44
+2021-22,Gujarat,Wheat,55176.43
+2021-22,Jharkhand,Wheat,58577.82
+2021-22,Karnataka,Wheat,41457.7
+2021-22,Madhya Pradesh,Wheat,53491.77
+2021-22,Maharashtra,Wheat,68920.47
+2021-22,West Bengal,Wheat,60397.75
+2021-22,Andhra Pradesh,Tur (Arhar),42563.92
+2021-22,Gujarat,Tur (Arhar),52887.46
+2021-22,Karnataka,Tur (Arhar),43460.65
+2021-22,Madhya Pradesh,Tur (Arhar),37319.37
+2021-22,Maharashtra,Tur (Arhar),99794.72
+2021-22,Odisha,Tur (Arhar),23600.7
+2021-22,Telangana,Tur (Arhar),50175.22
+2021-22,Andhra Pradesh,Moong,41853.72
+2021-22,Gujarat,Moong,40380.9
+2021-22,Karnataka,Moong,37111.9
+2021-22,Maharashtra,Moong,53699.56
+2021-22,Odisha,Moong,25403.16
+2021-22,Tamil Nadu,Moong,29318.36
+2021-22,Telangana,Moong,36493.31
+2021-22,West Bengal,Moong,24524.86
+2021-22,Andhra Pradesh,Urad,53334.29
+2021-22,Gujarat,Urad,36773.51
+2021-22,Karnataka,Urad,35563.34
+2021-22,Madhya Pradesh,Urad,29830.76
+2021-22,Maharashtra,Urad,48152.84
+2021-22,Odisha,Urad,24659.51
+2021-22,Tamil Nadu,Urad,47194.01
+2021-22,West Bengal,Urad,43639.63
+2021-22,Andhra Pradesh,Gram,66887.06
+2021-22,Bihar,Gram,54585.32
+2021-22,Chhattisgarh,Gram,49322.23
+2021-22,Gujarat,Gram,53674.5
+2021-22,Jharkhand,Gram,63186.27
+2021-22,Karnataka,Gram,42468.05
+2021-22,Madhya Pradesh,Gram,45140.41
+2021-22,Maharashtra,Gram,59659.26
+2021-22,Telangana,Gram,47421.01
+2021-22,Bihar,Masur,44249.41
+2021-22,Madhya Pradesh,Masur,37531.93
+2021-22,West Bengal,Masur,56400.79
+2021-22,Andhra Pradesh,Groundnut,83443.94
+2021-22,Gujarat,Groundnut,91647.16
+2021-22,Karnataka,Groundnut,71181.09
+2021-22,Kerala,Groundnut,76380.43
+2021-22,Maharashtra,Groundnut,116117.76
+2021-22,Odisha,Groundnut,63325.36
+2021-22,Tamil Nadu,Groundnut,88514.38
+2021-22,Telangana,Groundnut,134221.17
+2021-22,West Bengal,Groundnut,142380.27
+2021-22,Gujarat,Soyabean,47328.33
+2021-22,Karnataka,Soyabean,54644.83
+2021-22,Madhya Pradesh,Soyabean,41368.05
+2021-22,Maharashtra,Soyabean,69905.49
+2021-22,Telangana,Soyabean,50060.41
+2021-22,Andhra Pradesh,Sunflower,61548.78
+2021-22,Bihar,Sunflower,58394.25
+2021-22,Karnataka,Sunflower,52619.44
+2021-22,Andhra Pradesh,Sesamum (Til),32370.9
+2021-22,Gujarat,Sesamum (Til),48222.18
+2021-22,Kerala,Sesamum (Til),37748.92
+2021-22,Madhya Pradesh,Sesamum (Til),36656.62
+2021-22,Odisha,Sesamum (Til),22512.01
+2021-22,Telangana,Sesamum (Til),59606.95
+2021-22,West Bengal,Sesamum (Til),66579.84
+2021-22,Assam,Rapeseed & Mustard (Toria/Taramira),41318.2
+2021-22,Bihar,Rapeseed & Mustard (Toria/Taramira),48248.81
+2021-22,Gujarat,Rapeseed & Mustard (Toria/Taramira),78670.53
+2021-22,Jharkhand,Rapeseed & Mustard (Toria/Taramira),48008.66
+2021-22,Madhya Pradesh,Rapeseed & Mustard (Toria/Taramira),51926.77
+2021-22,Odisha,Rapeseed & Mustard (Toria/Taramira),26780.37
+2021-22,West Bengal,Rapeseed & Mustard (Toria/Taramira),61396.6
+2021-22,Odisha,Nigerseed,27311.46
+2021-22,Karnataka,Safflower,25162.48
+2021-22,Andhra Pradesh,Cotton,103711.47
+2021-22,Gujarat,Cotton,90293.41
+2021-22,Karnataka,Cotton,80319.39
+2021-22,Madhya Pradesh,Cotton,86207.82
+2021-22,Maharashtra,Cotton,94710.41
+2021-22,Odisha,Cotton,83250.5
+2021-22,Tamil Nadu,Cotton,124492.93
+2021-22,Telangana,Cotton,105757.45
+2021-22,Andhra Pradesh,Onion,136576.01
+2021-22,Gujarat,Onion,162732.58
+2021-22,Karnataka,Onion,93970.91
+2021-22,Madhya Pradesh,Onion,143481.01
+2021-22,Maharashtra,Onion,209323.61
+2021-22,Tamil Nadu,Onion,229074.27
+2021-22,Assam,Potato,142699.23
+2021-22,Bihar,Potato,98524.54
+2021-22,Gujarat,Potato,221557.43
+2021-22,Jharkhand,Potato,103673.89
+2021-22,West Bengal,Potato,252165.66
+2021-22,Andhra Pradesh,Sugarcane,158747.78
+2021-22,Gujarat,Sugarcane,147221.34
+2021-22,Karnataka,Sugarcane,131602.58
+2021-22,Maharashtra,Sugarcane,242597.98
+2021-22,Tamil Nadu,Sugarcane,249971.06
+2021-22,Assam,Jute,75599.72
+2021-22,Bihar,Jute,44664.15
+2021-22,West Bengal,Jute,123533.02
+2021-22,Uttar Pradesh,Maize,54392.83
+2021-22,Haryana,Paddy,102128.78
+2021-22,Himachal Pradesh,Paddy,67854.04
+2021-22,Punjab,Paddy,101344.4
+2021-22,Uttar Pradesh,Paddy,74657.27
+2021-22,Himachal Pradesh,Maize,54150.95
+2021-22,Punjab,Maize,78072.34
+2021-22,Rajasthan,Maize,63447.25
+2021-22,Rajasthan,Jowar,51098.91
+2021-22,Haryana,Bajra,43550.82
+2021-22,Rajasthan,Bajra,39544.05
+2021-22,Uttar Pradesh,Bajra,43686.38
+2021-22,Uttar Pradesh,Tur (Arhar),70317.18
+2021-22,Himachal Pradesh,Urad,41749.07
+2021-22,Haryana,Wheat,72474.94
+2021-22,Himachal Pradesh,Wheat,61293.38
+2021-22,Punjab,Wheat,69452.42
+2021-22,Rajasthan,Wheat,80947.34
+2021-22,Uttar Pradesh,Wheat,75951.54
+2021-22,Himachal Pradesh,Barley,57984.13
+2021-22,Rajasthan,Barley,78671.14
+2021-22,Uttar Pradesh,Barley,69483.21
+2021-22,Punjab,Moong,63055.09
+2021-22,Rajasthan,Moong,32520.12
+2021-22,Uttar Pradesh,Moong,34018.14
+2021-22,Rajasthan,Urad,37699.66
+2021-22,Uttar Pradesh,Urad,27658.8
+2021-22,Haryana,Gram,46228.55
+2021-22,Rajasthan,Gram,51929.55
+2021-22,Uttar Pradesh,Gram,52718.5
+2021-22,Uttar Pradesh,Masur,44926.36
+2021-22,Rajasthan,Groundnut,90887.28
+2021-22,Uttar Pradesh,Groundnut,48027.1
+2021-22,Himachal Pradesh,Soyabean,46691.26
+2021-22,Rajasthan,Soyabean,53934.49
+2021-22,Himachal Pradesh,Sesamum (Til),41898.13
+2021-22,Rajasthan,Sesamum (Til),28950.04
+2021-22,Uttar Pradesh,Sesamum (Til),24881.85
+2021-22,Haryana,Rapeseed & Mustard (Toria/Taramira),58663.21
+2021-22,Himachal Pradesh,Rapeseed & Mustard (Toria/Taramira),43693.44
+2021-22,Punjab,Rapeseed & Mustard (Toria/Taramira),67430.04
+2021-22,Rajasthan,Rapeseed & Mustard (Toria/Taramira),64044.68
+2021-22,Uttar Pradesh,Rapeseed & Mustard (Toria/Taramira),65953.71
+2021-22,Haryana,Cotton,77851.35
+2021-22,Punjab,Cotton,106421.19
+2021-22,Rajasthan,Cotton,99216.73
+2021-22,Rajasthan,Onion,203077.63
+2021-22,Himachal Pradesh,Potato,135989.54
+2021-22,Uttar Pradesh,Potato,164604.05
+2021-22,Haryana,Sugarcane,175823.04
+2021-22,Uttar Pradesh,Sugarcane,164137.39

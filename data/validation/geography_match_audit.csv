@@ -1,0 +1,759 @@
+source_dataset,source_state_raw,source_district_raw,normalized_state,normalized_district,source_record_count,exact_state_district_match,same_district_other_state_candidates,join_performed
+district wise rainfall normal.csv,ANDAMAN And NICOBAR ISLANDS,N & M ANDAMAN,andaman and nicobar islands,n & m andaman,1,False,[],False
+district wise rainfall normal.csv,ANDAMAN And NICOBAR ISLANDS,NICOBAR,andaman and nicobar islands,nicobar,1,False,[],False
+district wise rainfall normal.csv,ANDAMAN And NICOBAR ISLANDS,SOUTH ANDAMAN,andaman and nicobar islands,south andaman,1,False,"[""andaman & nicobar islands / south andaman""]",False
+district wise rainfall normal.csv,ANDHRA PRADESH,ADILABAD,andhra pradesh,adilabad,1,False,"[""telangana / adilabad""]",False
+district wise rainfall normal.csv,ANDHRA PRADESH,ANANTAPUR,andhra pradesh,anantapur,1,True,[],False
+district wise rainfall normal.csv,ANDHRA PRADESH,CHITTOOR,andhra pradesh,chittoor,1,True,[],False
+district wise rainfall normal.csv,ANDHRA PRADESH,EAST GODAVARI,andhra pradesh,east godavari,1,True,[],False
+district wise rainfall normal.csv,ANDHRA PRADESH,GUNTUR,andhra pradesh,guntur,1,True,[],False
+district wise rainfall normal.csv,ANDHRA PRADESH,HYDERABAD,andhra pradesh,hyderabad,1,False,[],False
+district wise rainfall normal.csv,ANDHRA PRADESH,KARIMNAGAR,andhra pradesh,karimnagar,1,False,"[""telangana / karimnagar""]",False
+district wise rainfall normal.csv,ANDHRA PRADESH,KHAMMAM,andhra pradesh,khammam,1,False,"[""telangana / khammam""]",False
+district wise rainfall normal.csv,ANDHRA PRADESH,KRISHNA,andhra pradesh,krishna,1,True,[],False
+district wise rainfall normal.csv,ANDHRA PRADESH,KUDDAPAH,andhra pradesh,kuddapah,1,False,[],False
+district wise rainfall normal.csv,ANDHRA PRADESH,KURNOOL,andhra pradesh,kurnool,1,True,[],False
+district wise rainfall normal.csv,ANDHRA PRADESH,MAHABUBNAGAR,andhra pradesh,mahabubnagar,1,False,"[""telangana / mahabubnagar""]",False
+district wise rainfall normal.csv,ANDHRA PRADESH,MEDAK,andhra pradesh,medak,1,False,"[""telangana / medak""]",False
+district wise rainfall normal.csv,ANDHRA PRADESH,NALGONDA,andhra pradesh,nalgonda,1,False,"[""telangana / nalgonda""]",False
+district wise rainfall normal.csv,ANDHRA PRADESH,NELLORE,andhra pradesh,nellore,1,False,[],False
+district wise rainfall normal.csv,ANDHRA PRADESH,NIZAMABAD,andhra pradesh,nizamabad,1,False,"[""telangana / nizamabad""]",False
+district wise rainfall normal.csv,ANDHRA PRADESH,PRAKASAM,andhra pradesh,prakasam,1,True,[],False
+district wise rainfall normal.csv,ANDHRA PRADESH,RANGAREDDY,andhra pradesh,rangareddy,1,False,"[""telangana / rangareddy""]",False
+district wise rainfall normal.csv,ANDHRA PRADESH,SRIKAKULAM,andhra pradesh,srikakulam,1,True,[],False
+district wise rainfall normal.csv,ANDHRA PRADESH,VISAKHAPATNAM,andhra pradesh,visakhapatnam,1,True,[],False
+district wise rainfall normal.csv,ANDHRA PRADESH,VIZIANAGARAM,andhra pradesh,vizianagaram,1,True,[],False
+district wise rainfall normal.csv,ANDHRA PRADESH,WARANGAL,andhra pradesh,warangal,1,False,[],False
+district wise rainfall normal.csv,ANDHRA PRADESH,WEST GODAVARI,andhra pradesh,west godavari,1,True,[],False
+district wise rainfall normal.csv,ARUNACHAL PRADESH,ANJAW (LOHIT),arunachal pradesh,anjaw (lohit),1,False,[],False
+district wise rainfall normal.csv,ARUNACHAL PRADESH,CHANGLANG,arunachal pradesh,changlang,1,True,[],False
+district wise rainfall normal.csv,ARUNACHAL PRADESH,DIBANG VALLEY,arunachal pradesh,dibang valley,1,True,[],False
+district wise rainfall normal.csv,ARUNACHAL PRADESH,EAST KAMENG,arunachal pradesh,east kameng,1,True,[],False
+district wise rainfall normal.csv,ARUNACHAL PRADESH,EAST SIANG,arunachal pradesh,east siang,1,True,[],False
+district wise rainfall normal.csv,ARUNACHAL PRADESH,KURUNG KUMEY,arunachal pradesh,kurung kumey,1,True,[],False
+district wise rainfall normal.csv,ARUNACHAL PRADESH,LOHIT,arunachal pradesh,lohit,1,True,[],False
+district wise rainfall normal.csv,ARUNACHAL PRADESH,LOW SUBANSIRI,arunachal pradesh,low subansiri,1,False,[],False
+district wise rainfall normal.csv,ARUNACHAL PRADESH,LOWER DIBANG,arunachal pradesh,lower dibang,1,False,[],False
+district wise rainfall normal.csv,ARUNACHAL PRADESH,PAPUM PARE,arunachal pradesh,papum pare,1,True,[],False
+district wise rainfall normal.csv,ARUNACHAL PRADESH,SUBANSIRI F.D,arunachal pradesh,subansiri f.d,1,False,[],False
+district wise rainfall normal.csv,ARUNACHAL PRADESH,TAWANG(W KAME,arunachal pradesh,tawang(w kame,1,False,[],False
+district wise rainfall normal.csv,ARUNACHAL PRADESH,TIRAP,arunachal pradesh,tirap,1,True,[],False
+district wise rainfall normal.csv,ARUNACHAL PRADESH,UPPER SIANG,arunachal pradesh,upper siang,1,True,[],False
+district wise rainfall normal.csv,ARUNACHAL PRADESH,WEST KAMENG,arunachal pradesh,west kameng,1,True,[],False
+district wise rainfall normal.csv,ARUNACHAL PRADESH,WEST SIANG,arunachal pradesh,west siang,1,True,[],False
+district wise rainfall normal.csv,ASSAM,BAKSA BARPETA,assam,baksa barpeta,1,False,[],False
+district wise rainfall normal.csv,ASSAM,BARPETA,assam,barpeta,1,True,[],False
+district wise rainfall normal.csv,ASSAM,BONGAIGAON,assam,bongaigaon,1,True,[],False
+district wise rainfall normal.csv,ASSAM,CACHAR,assam,cachar,1,True,[],False
+district wise rainfall normal.csv,ASSAM,CHIRANG(BONGAI,assam,chirang(bongai,1,False,[],False
+district wise rainfall normal.csv,ASSAM,DARRANG,assam,darrang,1,True,[],False
+district wise rainfall normal.csv,ASSAM,DHEMAJI(LAKHI,assam,dhemaji(lakhi,1,False,[],False
+district wise rainfall normal.csv,ASSAM,DHUBRI,assam,dhubri,1,True,[],False
+district wise rainfall normal.csv,ASSAM,DIBRUGARH,assam,dibrugarh,1,True,[],False
+district wise rainfall normal.csv,ASSAM,GOALPARA,assam,goalpara,1,True,[],False
+district wise rainfall normal.csv,ASSAM,GOLAGHAT,assam,golaghat,1,True,[],False
+district wise rainfall normal.csv,ASSAM,HAILAKANDI,assam,hailakandi,1,True,[],False
+district wise rainfall normal.csv,ASSAM,JORHAT,assam,jorhat,1,True,[],False
+district wise rainfall normal.csv,ASSAM,KAMRUP,assam,kamrup,1,True,[],False
+district wise rainfall normal.csv,ASSAM,KAMRUP METROP,assam,kamrup metrop,1,False,[],False
+district wise rainfall normal.csv,ASSAM,KARBI ANGLONG,assam,karbi anglong,1,True,[],False
+district wise rainfall normal.csv,ASSAM,KARIMGANJ,assam,karimganj,1,True,[],False
+district wise rainfall normal.csv,ASSAM,KOKRAJHAR,assam,kokrajhar,1,True,[],False
+district wise rainfall normal.csv,ASSAM,LAKHIMPUR,assam,lakhimpur,1,True,[],False
+district wise rainfall normal.csv,ASSAM,MORIGAON,assam,morigaon,1,True,[],False
+district wise rainfall normal.csv,ASSAM,NAGAON,assam,nagaon,1,True,[],False
+district wise rainfall normal.csv,ASSAM,NALBARI,assam,nalbari,1,True,[],False
+district wise rainfall normal.csv,ASSAM,NORTH CACHAR,assam,north cachar,1,False,[],False
+district wise rainfall normal.csv,ASSAM,SHONITPUR,assam,shonitpur,1,False,[],False
+district wise rainfall normal.csv,ASSAM,SIVASAGAR,assam,sivasagar,1,True,[],False
+district wise rainfall normal.csv,ASSAM,TINSUKIA,assam,tinsukia,1,True,[],False
+district wise rainfall normal.csv,ASSAM,UDALGURI(DARA,assam,udalguri(dara,1,False,[],False
+district wise rainfall normal.csv,BIHAR,ARARIA,bihar,araria,1,True,[],False
+district wise rainfall normal.csv,BIHAR,ARWAL,bihar,arwal,1,True,[],False
+district wise rainfall normal.csv,BIHAR,AURANGABAD,bihar,aurangabad,1,True,"[""maharashtra / aurangabad""]",False
+district wise rainfall normal.csv,BIHAR,BANKA,bihar,banka,1,True,[],False
+district wise rainfall normal.csv,BIHAR,BEGUSARAI,bihar,begusarai,1,True,[],False
+district wise rainfall normal.csv,BIHAR,BHABUA,bihar,bhabua,1,False,[],False
+district wise rainfall normal.csv,BIHAR,BHAGALPUR,bihar,bhagalpur,1,True,[],False
+district wise rainfall normal.csv,BIHAR,BHOJPUR,bihar,bhojpur,1,True,[],False
+district wise rainfall normal.csv,BIHAR,BUXAR,bihar,buxar,1,True,[],False
+district wise rainfall normal.csv,BIHAR,DARBHANGA,bihar,darbhanga,1,True,[],False
+district wise rainfall normal.csv,BIHAR,EAST CHAMPARAN,bihar,east champaran,1,False,[],False
+district wise rainfall normal.csv,BIHAR,GAYA,bihar,gaya,1,True,[],False
+district wise rainfall normal.csv,BIHAR,GOPALGANJ,bihar,gopalganj,1,True,[],False
+district wise rainfall normal.csv,BIHAR,JAHANABAD,bihar,jahanabad,1,False,[],False
+district wise rainfall normal.csv,BIHAR,JAMUI,bihar,jamui,1,True,[],False
+district wise rainfall normal.csv,BIHAR,KATIHAR,bihar,katihar,1,True,[],False
+district wise rainfall normal.csv,BIHAR,KHAGARIA,bihar,khagaria,1,True,[],False
+district wise rainfall normal.csv,BIHAR,KISHANGANJ,bihar,kishanganj,1,True,[],False
+district wise rainfall normal.csv,BIHAR,LAKHISARAI,bihar,lakhisarai,1,True,[],False
+district wise rainfall normal.csv,BIHAR,MADHEPURA,bihar,madhepura,1,True,[],False
+district wise rainfall normal.csv,BIHAR,MADHUBANI,bihar,madhubani,1,True,[],False
+district wise rainfall normal.csv,BIHAR,MUNGER,bihar,munger,1,True,[],False
+district wise rainfall normal.csv,BIHAR,MUZAFFARPUR,bihar,muzaffarpur,1,True,[],False
+district wise rainfall normal.csv,BIHAR,NALANDA,bihar,nalanda,1,True,[],False
+district wise rainfall normal.csv,BIHAR,NAWADA,bihar,nawada,1,True,[],False
+district wise rainfall normal.csv,BIHAR,PATNA,bihar,patna,1,True,[],False
+district wise rainfall normal.csv,BIHAR,PURNEA,bihar,purnea,1,False,[],False
+district wise rainfall normal.csv,BIHAR,ROHTAS,bihar,rohtas,1,True,[],False
+district wise rainfall normal.csv,BIHAR,SAHARSA,bihar,saharsa,1,True,[],False
+district wise rainfall normal.csv,BIHAR,SAMASTIPUR,bihar,samastipur,1,True,[],False
+district wise rainfall normal.csv,BIHAR,SARAN,bihar,saran,1,True,[],False
+district wise rainfall normal.csv,BIHAR,SHEIKHPURA,bihar,sheikhpura,1,True,[],False
+district wise rainfall normal.csv,BIHAR,SHEOHAR,bihar,sheohar,1,True,[],False
+district wise rainfall normal.csv,BIHAR,SITAMARHI,bihar,sitamarhi,1,True,[],False
+district wise rainfall normal.csv,BIHAR,SIWAN,bihar,siwan,1,True,[],False
+district wise rainfall normal.csv,BIHAR,SUPAUL,bihar,supaul,1,True,[],False
+district wise rainfall normal.csv,BIHAR,VAISHALI,bihar,vaishali,1,True,[],False
+district wise rainfall normal.csv,BIHAR,WEST CHAMPARAN,bihar,west champaran,1,False,[],False
+district wise rainfall normal.csv,CHANDIGARH,CHANDIGARH,chandigarh,chandigarh,1,True,[],False
+district wise rainfall normal.csv,CHATISGARH,BASTAR,chatisgarh,bastar,1,False,"[""chhatisgarh / bastar""]",False
+district wise rainfall normal.csv,CHATISGARH,BIJAPUR,chatisgarh,bijapur,1,False,"[""chhatisgarh / bijapur"", ""karnataka / bijapur""]",False
+district wise rainfall normal.csv,CHATISGARH,BILASPUR,chatisgarh,bilaspur,1,False,"[""chhatisgarh / bilaspur"", ""himachal pradesh / bilaspur""]",False
+district wise rainfall normal.csv,CHATISGARH,DANTEWADA,chatisgarh,dantewada,1,False,[],False
+district wise rainfall normal.csv,CHATISGARH,DHAMTARI,chatisgarh,dhamtari,1,False,"[""chhatisgarh / dhamtari""]",False
+district wise rainfall normal.csv,CHATISGARH,DURG,chatisgarh,durg,1,False,"[""chhatisgarh / durg""]",False
+district wise rainfall normal.csv,CHATISGARH,JANJGIR-CHAMP,chatisgarh,janjgir-champ,1,False,[],False
+district wise rainfall normal.csv,CHATISGARH,JASHPUR,chatisgarh,jashpur,1,False,"[""chhatisgarh / jashpur""]",False
+district wise rainfall normal.csv,CHATISGARH,KANKER (NORH,chatisgarh,kanker (norh,1,False,[],False
+district wise rainfall normal.csv,CHATISGARH,KORBA,chatisgarh,korba,1,False,"[""chhatisgarh / korba""]",False
+district wise rainfall normal.csv,CHATISGARH,KORIYA,chatisgarh,koriya,1,False,"[""chhatisgarh / koriya""]",False
+district wise rainfall normal.csv,CHATISGARH,KOWARDHA (KAB,chatisgarh,kowardha (kab,1,False,[],False
+district wise rainfall normal.csv,CHATISGARH,MAHASAMUND,chatisgarh,mahasamund,1,False,"[""chhatisgarh / mahasamund""]",False
+district wise rainfall normal.csv,CHATISGARH,NARAYANPUR,chatisgarh,narayanpur,1,False,"[""chhatisgarh / narayanpur""]",False
+district wise rainfall normal.csv,CHATISGARH,RAIGARH,chatisgarh,raigarh,1,False,"[""chhatisgarh / raigarh"", ""maharashtra / raigarh""]",False
+district wise rainfall normal.csv,CHATISGARH,RAIPUR,chatisgarh,raipur,1,False,"[""chhatisgarh / raipur""]",False
+district wise rainfall normal.csv,CHATISGARH,RAJNANDGAON,chatisgarh,rajnandgaon,1,False,"[""chhatisgarh / rajnandgaon""]",False
+district wise rainfall normal.csv,CHATISGARH,SURGUJA,chatisgarh,surguja,1,False,"[""chhatisgarh / surguja""]",False
+district wise rainfall normal.csv,DADAR NAGAR HAVELI,DNH,dadar nagar haveli,dnh,1,False,[],False
+district wise rainfall normal.csv,DAMAN AND DUI,DAMAN,daman and dui,daman,1,False,"[""daman & diu / daman""]",False
+district wise rainfall normal.csv,DAMAN AND DUI,DIU,daman and dui,diu,1,False,"[""daman & diu / diu""]",False
+district wise rainfall normal.csv,DELHI,CENTRAL DELHI,delhi,central delhi,1,False,[],False
+district wise rainfall normal.csv,DELHI,EAST DELHI,delhi,east delhi,1,False,[],False
+district wise rainfall normal.csv,DELHI,NE DELHI,delhi,ne delhi,1,False,[],False
+district wise rainfall normal.csv,DELHI,NEW DELHI,delhi,new delhi,1,False,"[""nct of delhi / new delhi""]",False
+district wise rainfall normal.csv,DELHI,NORTH DELHI,delhi,north delhi,1,False,[],False
+district wise rainfall normal.csv,DELHI,NW DELHI,delhi,nw delhi,1,False,[],False
+district wise rainfall normal.csv,DELHI,SOUTH DELHI,delhi,south delhi,1,False,[],False
+district wise rainfall normal.csv,DELHI,SW DELHI,delhi,sw delhi,1,False,[],False
+district wise rainfall normal.csv,DELHI,WEST DELHI,delhi,west delhi,1,False,[],False
+district wise rainfall normal.csv,GOA,NORTH GOA,goa,north goa,1,True,[],False
+district wise rainfall normal.csv,GOA,SOUTH GOA,goa,south goa,1,True,[],False
+district wise rainfall normal.csv,GUJARAT,AHMEDABAD,gujarat,ahmedabad,1,False,[],False
+district wise rainfall normal.csv,GUJARAT,AMRELI,gujarat,amreli,1,True,[],False
+district wise rainfall normal.csv,GUJARAT,ANAND(KHR),gujarat,anand(khr),1,False,[],False
+district wise rainfall normal.csv,GUJARAT,BANASKANTHA,gujarat,banaskantha,1,False,[],False
+district wise rainfall normal.csv,GUJARAT,BARODA,gujarat,baroda,1,False,[],False
+district wise rainfall normal.csv,GUJARAT,BHARUCH,gujarat,bharuch,1,True,[],False
+district wise rainfall normal.csv,GUJARAT,BHAVNAGAR,gujarat,bhavnagar,1,True,[],False
+district wise rainfall normal.csv,GUJARAT,DAHOD(PNML),gujarat,dahod(pnml),1,False,[],False
+district wise rainfall normal.csv,GUJARAT,DANGS,gujarat,dangs,1,False,[],False
+district wise rainfall normal.csv,GUJARAT,GANDHINAGAR,gujarat,gandhinagar,1,True,[],False
+district wise rainfall normal.csv,GUJARAT,JAMNAGAR,gujarat,jamnagar,1,True,[],False
+district wise rainfall normal.csv,GUJARAT,JUNAGADH,gujarat,junagadh,1,True,[],False
+district wise rainfall normal.csv,GUJARAT,KHEDA,gujarat,kheda,1,True,[],False
+district wise rainfall normal.csv,GUJARAT,KUTCH,gujarat,kutch,1,False,[],False
+district wise rainfall normal.csv,GUJARAT,MEHSANA,gujarat,mehsana,1,False,[],False
+district wise rainfall normal.csv,GUJARAT,NARMADA(BRC),gujarat,narmada(brc),1,False,[],False
+district wise rainfall normal.csv,GUJARAT,NAVSARI(VSD),gujarat,navsari(vsd),1,False,[],False
+district wise rainfall normal.csv,GUJARAT,PANCHMAHALS,gujarat,panchmahals,1,False,[],False
+district wise rainfall normal.csv,GUJARAT,PATAN(MHSN),gujarat,patan(mhsn),1,False,[],False
+district wise rainfall normal.csv,GUJARAT,PORBANDAR,gujarat,porbandar,1,True,[],False
+district wise rainfall normal.csv,GUJARAT,RAJKOT,gujarat,rajkot,1,True,[],False
+district wise rainfall normal.csv,GUJARAT,SABARKANTHA,gujarat,sabarkantha,1,False,[],False
+district wise rainfall normal.csv,GUJARAT,SURAT,gujarat,surat,1,True,[],False
+district wise rainfall normal.csv,GUJARAT,SURENDRANAGAR,gujarat,surendranagar,1,True,[],False
+district wise rainfall normal.csv,GUJARAT,TAPI(SRT),gujarat,tapi(srt),1,False,[],False
+district wise rainfall normal.csv,GUJARAT,VALSAD,gujarat,valsad,1,True,[],False
+district wise rainfall normal.csv,HARYANA,AMBALA,haryana,ambala,1,True,[],False
+district wise rainfall normal.csv,HARYANA,BHIWANI,haryana,bhiwani,1,True,[],False
+district wise rainfall normal.csv,HARYANA,FARIDABAD,haryana,faridabad,1,True,[],False
+district wise rainfall normal.csv,HARYANA,FATEHABAD,haryana,fatehabad,1,True,[],False
+district wise rainfall normal.csv,HARYANA,GURGAON,haryana,gurgaon,1,True,[],False
+district wise rainfall normal.csv,HARYANA,HISAR,haryana,hisar,1,True,[],False
+district wise rainfall normal.csv,HARYANA,JHAJJAR,haryana,jhajjar,1,True,[],False
+district wise rainfall normal.csv,HARYANA,JIND,haryana,jind,1,True,[],False
+district wise rainfall normal.csv,HARYANA,KAITHAL,haryana,kaithal,1,True,[],False
+district wise rainfall normal.csv,HARYANA,KARNAL,haryana,karnal,1,True,[],False
+district wise rainfall normal.csv,HARYANA,KURUKSHETRA,haryana,kurukshetra,1,True,[],False
+district wise rainfall normal.csv,HARYANA,MAHENDRAGARH,haryana,mahendragarh,1,True,[],False
+district wise rainfall normal.csv,HARYANA,MEWAT,haryana,mewat,1,True,[],False
+district wise rainfall normal.csv,HARYANA,PALWAL(FRD),haryana,palwal(frd),1,False,[],False
+district wise rainfall normal.csv,HARYANA,PANCHKULA,haryana,panchkula,1,True,[],False
+district wise rainfall normal.csv,HARYANA,PANIPAT,haryana,panipat,1,True,[],False
+district wise rainfall normal.csv,HARYANA,REWARI,haryana,rewari,1,True,[],False
+district wise rainfall normal.csv,HARYANA,ROHTAK,haryana,rohtak,1,True,[],False
+district wise rainfall normal.csv,HARYANA,SIRSA,haryana,sirsa,1,True,[],False
+district wise rainfall normal.csv,HARYANA,SONEPAT(RTK),haryana,sonepat(rtk),1,False,[],False
+district wise rainfall normal.csv,HARYANA,YAMUNANAGAR,haryana,yamunanagar,1,True,[],False
+district wise rainfall normal.csv,HIMACHAL,BILASPUR,himachal,bilaspur,1,False,"[""chhatisgarh / bilaspur"", ""himachal pradesh / bilaspur""]",False
+district wise rainfall normal.csv,HIMACHAL,CHAMBA,himachal,chamba,1,False,"[""himachal pradesh / chamba""]",False
+district wise rainfall normal.csv,HIMACHAL,HAMIRPUR,himachal,hamirpur,1,False,"[""himachal pradesh / hamirpur"", ""uttar pradesh / hamirpur""]",False
+district wise rainfall normal.csv,HIMACHAL,KANGRA,himachal,kangra,1,False,"[""himachal pradesh / kangra""]",False
+district wise rainfall normal.csv,HIMACHAL,KINNAUR,himachal,kinnaur,1,False,"[""himachal pradesh / kinnaur""]",False
+district wise rainfall normal.csv,HIMACHAL,KULLU,himachal,kullu,1,False,"[""himachal pradesh / kullu""]",False
+district wise rainfall normal.csv,HIMACHAL,LAHUL & SPITI,himachal,lahul & spiti,1,False,"[""himachal pradesh / lahul & spiti""]",False
+district wise rainfall normal.csv,HIMACHAL,MANDI,himachal,mandi,1,False,"[""himachal pradesh / mandi""]",False
+district wise rainfall normal.csv,HIMACHAL,SHIMLA,himachal,shimla,1,False,"[""himachal pradesh / shimla""]",False
+district wise rainfall normal.csv,HIMACHAL,SIRMAUR,himachal,sirmaur,1,False,"[""himachal pradesh / sirmaur""]",False
+district wise rainfall normal.csv,HIMACHAL,SOLAN,himachal,solan,1,False,"[""himachal pradesh / solan""]",False
+district wise rainfall normal.csv,HIMACHAL,UNA,himachal,una,1,False,"[""himachal pradesh / una""]",False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,ANANTNAG,jammu and kashmir,anantnag,1,False,"[""jammu & kashmir / anantnag""]",False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,BADGAM,jammu and kashmir,badgam,1,False,"[""jammu & kashmir / badgam""]",False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,BANDIPORE,jammu and kashmir,bandipore,1,False,"[""jammu & kashmir / bandipore""]",False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,BARAMULLA,jammu and kashmir,baramulla,1,False,[],False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,DODA,jammu and kashmir,doda,1,False,"[""jammu & kashmir / doda""]",False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,GANDERWAL,jammu and kashmir,ganderwal,1,False,[],False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,JAMMU,jammu and kashmir,jammu,1,False,"[""jammu & kashmir / jammu""]",False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,KARGIL,jammu and kashmir,kargil,1,False,"[""ladakh / kargil""]",False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,KATHUA,jammu and kashmir,kathua,1,False,"[""jammu & kashmir / kathua""]",False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,KISTWAR,jammu and kashmir,kistwar,1,False,[],False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,KULGAM/(ANT),jammu and kashmir,kulgam/(ant),1,False,[],False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,KUPWARA,jammu and kashmir,kupwara,1,False,"[""jammu & kashmir / kupwara""]",False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,LADAKH (LEH),jammu and kashmir,ladakh (leh),1,False,[],False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,POONCH,jammu and kashmir,poonch,1,False,[],False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,PULWAMA,jammu and kashmir,pulwama,1,False,"[""jammu & kashmir / pulwama""]",False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,RAJOURI,jammu and kashmir,rajouri,1,False,"[""jammu & kashmir / rajouri""]",False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,RAMBAN(DDA),jammu and kashmir,ramban(dda),1,False,[],False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,REASI,jammu and kashmir,reasi,1,False,"[""jammu & kashmir / reasi""]",False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,SAMBA,jammu and kashmir,samba,1,False,"[""jammu & kashmir / samba""]",False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,SHOPAN,jammu and kashmir,shopan,1,False,[],False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,SRINAGAR,jammu and kashmir,srinagar,1,False,"[""jammu & kashmir / srinagar""]",False
+district wise rainfall normal.csv,JAMMU AND KASHMIR,UDHAMPUR,jammu and kashmir,udhampur,1,False,"[""jammu & kashmir / udhampur""]",False
+district wise rainfall normal.csv,JHARKHAND,BOKARO,jharkhand,bokaro,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,CHATRA,jharkhand,chatra,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,DEOGHAR,jharkhand,deoghar,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,DHANBAD,jharkhand,dhanbad,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,DUMKA,jharkhand,dumka,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,EAST SINGHBHU,jharkhand,east singhbhu,1,False,[],False
+district wise rainfall normal.csv,JHARKHAND,GARHWA,jharkhand,garhwa,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,GIRIDIH,jharkhand,giridih,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,GODDA,jharkhand,godda,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,GUMLA,jharkhand,gumla,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,HAZARIBAG,jharkhand,hazaribag,1,False,[],False
+district wise rainfall normal.csv,JHARKHAND,JAMTARA,jharkhand,jamtara,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,KHUNTI(RANCHI,jharkhand,khunti(ranchi,1,False,[],False
+district wise rainfall normal.csv,JHARKHAND,KODERMA,jharkhand,koderma,1,False,[],False
+district wise rainfall normal.csv,JHARKHAND,LATEHAR,jharkhand,latehar,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,LOHARDAGA,jharkhand,lohardaga,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,PAKUR,jharkhand,pakur,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,PALAMU,jharkhand,palamu,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,RAMGARH,jharkhand,ramgarh,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,RANCHI,jharkhand,ranchi,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,SAHIBGANJ,jharkhand,sahibganj,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,SERAIKELA-KHA,jharkhand,seraikela-kha,1,False,[],False
+district wise rainfall normal.csv,JHARKHAND,SIMDEGA,jharkhand,simdega,1,True,[],False
+district wise rainfall normal.csv,JHARKHAND,WEST SINGHBHUM,jharkhand,west singhbhum,1,False,[],False
+district wise rainfall normal.csv,KARNATAKA,BAGALKOTE,karnataka,bagalkote,1,False,[],False
+district wise rainfall normal.csv,KARNATAKA,BANGALORE RUR,karnataka,bangalore rur,1,False,[],False
+district wise rainfall normal.csv,KARNATAKA,BANGALORE URB,karnataka,bangalore urb,1,False,[],False
+district wise rainfall normal.csv,KARNATAKA,BELGAM,karnataka,belgam,1,False,[],False
+district wise rainfall normal.csv,KARNATAKA,BELLARY,karnataka,bellary,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,BIDAR,karnataka,bidar,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,BIJAPUR,karnataka,bijapur,1,True,"[""chhatisgarh / bijapur""]",False
+district wise rainfall normal.csv,KARNATAKA,CHAMARAJANAGA,karnataka,chamarajanaga,1,False,[],False
+district wise rainfall normal.csv,KARNATAKA,CHICKBALLAPUR,karnataka,chickballapur,1,False,[],False
+district wise rainfall normal.csv,KARNATAKA,CHIKMAGALUR,karnataka,chikmagalur,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,CHITRADURGA,karnataka,chitradurga,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,DAKSHIN KANDA,karnataka,dakshin kanda,1,False,[],False
+district wise rainfall normal.csv,KARNATAKA,DAVANGERE,karnataka,davangere,1,False,[],False
+district wise rainfall normal.csv,KARNATAKA,DHARWAD,karnataka,dharwad,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,GADAG,karnataka,gadag,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,GULBARGA,karnataka,gulbarga,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,HASSAN,karnataka,hassan,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,HAVERI,karnataka,haveri,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,KODAGU,karnataka,kodagu,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,KOLAR,karnataka,kolar,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,KOPPAL,karnataka,koppal,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,MANDYA,karnataka,mandya,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,MYSORE,karnataka,mysore,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,RAICHUR,karnataka,raichur,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,RAMNAGAR(BNGR),karnataka,ramnagar(bngr),1,False,[],False
+district wise rainfall normal.csv,KARNATAKA,SHIMOGA,karnataka,shimoga,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,TUMKUR,karnataka,tumkur,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,UDUPI,karnataka,udupi,1,True,[],False
+district wise rainfall normal.csv,KARNATAKA,UTTAR KANNADA,karnataka,uttar kannada,1,False,[],False
+district wise rainfall normal.csv,KARNATAKA,YADGIR,karnataka,yadgir,1,True,[],False
+district wise rainfall normal.csv,KERALA,ALAPPUZHA,kerala,alappuzha,1,True,[],False
+district wise rainfall normal.csv,KERALA,CANNUR,kerala,cannur,1,False,[],False
+district wise rainfall normal.csv,KERALA,ERNAKULAM,kerala,ernakulam,1,True,[],False
+district wise rainfall normal.csv,KERALA,IDUKKI,kerala,idukki,1,True,[],False
+district wise rainfall normal.csv,KERALA,KASARGOD,kerala,kasargod,1,False,[],False
+district wise rainfall normal.csv,KERALA,KOLLAM,kerala,kollam,1,True,[],False
+district wise rainfall normal.csv,KERALA,KOTTAYAM,kerala,kottayam,1,True,[],False
+district wise rainfall normal.csv,KERALA,KOZHIKODE,kerala,kozhikode,1,True,[],False
+district wise rainfall normal.csv,KERALA,MALAPPURAM,kerala,malappuram,1,True,[],False
+district wise rainfall normal.csv,KERALA,PALAKKAD,kerala,palakkad,1,True,[],False
+district wise rainfall normal.csv,KERALA,PATHANAMTHITTA,kerala,pathanamthitta,1,True,[],False
+district wise rainfall normal.csv,KERALA,THIRUVANANTHA,kerala,thiruvanantha,1,False,[],False
+district wise rainfall normal.csv,KERALA,THRISSUR,kerala,thrissur,1,True,[],False
+district wise rainfall normal.csv,KERALA,WAYANAD,kerala,wayanad,1,True,[],False
+district wise rainfall normal.csv,LAKSHADWEEP,LAKSHADWEEP,lakshadweep,lakshadweep,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,ALIRAJPUR(JBA),madhya pradesh,alirajpur(jba),1,False,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,ANUPPUR(SHAHD,madhya pradesh,anuppur(shahd,1,False,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,ASHOKNAGAR(GNA,madhya pradesh,ashoknagar(gna,1,False,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,BALAGHAT,madhya pradesh,balaghat,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,BARWANI,madhya pradesh,barwani,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,BETUL,madhya pradesh,betul,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,BHIND,madhya pradesh,bhind,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,BHOPAL,madhya pradesh,bhopal,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,BURHANPUR,madhya pradesh,burhanpur,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,CHHATARPUR,madhya pradesh,chhatarpur,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,CHHINDWARA,madhya pradesh,chhindwara,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,DAMOH,madhya pradesh,damoh,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,DATIA,madhya pradesh,datia,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,DEWAS,madhya pradesh,dewas,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,DHAR,madhya pradesh,dhar,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,DINDORI,madhya pradesh,dindori,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,GUNA,madhya pradesh,guna,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,GWALIOR,madhya pradesh,gwalior,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,HARDA,madhya pradesh,harda,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,HOSHANGABAD,madhya pradesh,hoshangabad,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,INDORE,madhya pradesh,indore,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,JABALPUR,madhya pradesh,jabalpur,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,JHABUA,madhya pradesh,jhabua,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,KATNI,madhya pradesh,katni,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,KHANDWA,madhya pradesh,khandwa,1,False,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,KHARGONE,madhya pradesh,khargone,1,False,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,MANDLA,madhya pradesh,mandla,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,MANDSAUR,madhya pradesh,mandsaur,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,MORENA,madhya pradesh,morena,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,NARSINGHPUR,madhya pradesh,narsinghpur,1,False,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,NEEMUCH,madhya pradesh,neemuch,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,PANNA,madhya pradesh,panna,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,RAISEN,madhya pradesh,raisen,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,RAJGARH,madhya pradesh,rajgarh,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,RATLAM,madhya pradesh,ratlam,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,REWA,madhya pradesh,rewa,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,SAGAR,madhya pradesh,sagar,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,SATNA,madhya pradesh,satna,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,SEHORE,madhya pradesh,sehore,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,SEONI,madhya pradesh,seoni,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,SHAHDOL,madhya pradesh,shahdol,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,SHAJAPUR,madhya pradesh,shajapur,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,SHEOPUR,madhya pradesh,sheopur,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,SHIVPURI,madhya pradesh,shivpuri,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,SIDHI,madhya pradesh,sidhi,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,SINGRAULI,madhya pradesh,singrauli,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,TIKAMGARH,madhya pradesh,tikamgarh,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,UJJAIN,madhya pradesh,ujjain,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,UMARIA,madhya pradesh,umaria,1,True,[],False
+district wise rainfall normal.csv,MADHYA PRADESH,VIDISHA,madhya pradesh,vidisha,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,AHMEDNAGAR,maharashtra,ahmednagar,1,False,[],False
+district wise rainfall normal.csv,MAHARASHTRA,AKOLA,maharashtra,akola,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,AMRAVATI,maharashtra,amravati,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,AURANGABAD,maharashtra,aurangabad,1,True,"[""bihar / aurangabad""]",False
+district wise rainfall normal.csv,MAHARASHTRA,BEED,maharashtra,beed,1,False,[],False
+district wise rainfall normal.csv,MAHARASHTRA,BHANDARA,maharashtra,bhandara,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,BULDHANA,maharashtra,buldhana,1,False,[],False
+district wise rainfall normal.csv,MAHARASHTRA,CHANDRAPUR,maharashtra,chandrapur,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,DHULE,maharashtra,dhule,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,GADCHIROLI,maharashtra,gadchiroli,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,GONDIA,maharashtra,gondia,1,False,[],False
+district wise rainfall normal.csv,MAHARASHTRA,HINGOLI,maharashtra,hingoli,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,JALGAON,maharashtra,jalgaon,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,JALNA,maharashtra,jalna,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,KOLHAPUR,maharashtra,kolhapur,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,LATUR,maharashtra,latur,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,MUMBAI CITY,maharashtra,mumbai city,1,False,[],False
+district wise rainfall normal.csv,MAHARASHTRA,MUMBAI SUB,maharashtra,mumbai sub,1,False,[],False
+district wise rainfall normal.csv,MAHARASHTRA,NAGPUR,maharashtra,nagpur,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,NANDED,maharashtra,nanded,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,NANDURBAR,maharashtra,nandurbar,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,NASHIK,maharashtra,nashik,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,OSMANABAD,maharashtra,osmanabad,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,PARBHANI,maharashtra,parbhani,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,PUNE,maharashtra,pune,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,RAIGAD,maharashtra,raigad,1,False,[],False
+district wise rainfall normal.csv,MAHARASHTRA,RATNAGIRI,maharashtra,ratnagiri,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,SANGLI,maharashtra,sangli,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,SATARA,maharashtra,satara,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,SINDHUDURG,maharashtra,sindhudurg,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,SOLAPUR,maharashtra,solapur,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,THANE,maharashtra,thane,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,WARDHA,maharashtra,wardha,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,WASHIM,maharashtra,washim,1,True,[],False
+district wise rainfall normal.csv,MAHARASHTRA,YAVATMAL,maharashtra,yavatmal,1,True,[],False
+district wise rainfall normal.csv,MANIPUR,BISHNUPUR,manipur,bishnupur,1,True,[],False
+district wise rainfall normal.csv,MANIPUR,CHANDEL,manipur,chandel,1,True,[],False
+district wise rainfall normal.csv,MANIPUR,CHURACHANDPUR,manipur,churachandpur,1,True,[],False
+district wise rainfall normal.csv,MANIPUR,IMPHAL EAST,manipur,imphal east,1,True,[],False
+district wise rainfall normal.csv,MANIPUR,IMPHAL WEST,manipur,imphal west,1,True,[],False
+district wise rainfall normal.csv,MANIPUR,SENAPATI,manipur,senapati,1,True,[],False
+district wise rainfall normal.csv,MANIPUR,TAMENGLONG,manipur,tamenglong,1,True,[],False
+district wise rainfall normal.csv,MANIPUR,THOUBAL,manipur,thoubal,1,True,[],False
+district wise rainfall normal.csv,MANIPUR,UKHRUL,manipur,ukhrul,1,True,[],False
+district wise rainfall normal.csv,MEGHALAYA,EAST GARO HIL,meghalaya,east garo hil,1,False,[],False
+district wise rainfall normal.csv,MEGHALAYA,EAST KHASI HI,meghalaya,east khasi hi,1,False,[],False
+district wise rainfall normal.csv,MEGHALAYA,JAINTIA HILLS,meghalaya,jaintia hills,1,False,[],False
+district wise rainfall normal.csv,MEGHALAYA,RI-BHOI,meghalaya,ri-bhoi,1,False,[],False
+district wise rainfall normal.csv,MEGHALAYA,SOUTH GARO HI,meghalaya,south garo hi,1,False,[],False
+district wise rainfall normal.csv,MEGHALAYA,W KHASI HILL,meghalaya,w khasi hill,1,False,[],False
+district wise rainfall normal.csv,MEGHALAYA,WEST GARO HIL,meghalaya,west garo hil,1,False,[],False
+district wise rainfall normal.csv,MIZORAM,AIZAWL,mizoram,aizawl,1,True,[],False
+district wise rainfall normal.csv,MIZORAM,CHAMPHAI,mizoram,champhai,1,True,[],False
+district wise rainfall normal.csv,MIZORAM,CHHIMTUIPUI,mizoram,chhimtuipui,1,False,[],False
+district wise rainfall normal.csv,MIZORAM,KOLASIB,mizoram,kolasib,1,True,[],False
+district wise rainfall normal.csv,MIZORAM,LAWNGTLAI,mizoram,lawngtlai,1,True,[],False
+district wise rainfall normal.csv,MIZORAM,LUNGLEI,mizoram,lunglei,1,True,[],False
+district wise rainfall normal.csv,MIZORAM,MAMIT,mizoram,mamit,1,True,[],False
+district wise rainfall normal.csv,MIZORAM,SAIHA,mizoram,saiha,1,True,[],False
+district wise rainfall normal.csv,MIZORAM,SERCHHIP,mizoram,serchhip,1,True,[],False
+district wise rainfall normal.csv,NAGALAND,DIMAPUR,nagaland,dimapur,1,True,[],False
+district wise rainfall normal.csv,NAGALAND,KEPHRIE,nagaland,kephrie,1,False,[],False
+district wise rainfall normal.csv,NAGALAND,KOHIMA,nagaland,kohima,1,True,[],False
+district wise rainfall normal.csv,NAGALAND,LONGLENG,nagaland,longleng,1,True,[],False
+district wise rainfall normal.csv,NAGALAND,MOKOKCHUNG,nagaland,mokokchung,1,True,[],False
+district wise rainfall normal.csv,NAGALAND,MON,nagaland,mon,1,True,[],False
+district wise rainfall normal.csv,NAGALAND,PEREN,nagaland,peren,1,True,[],False
+district wise rainfall normal.csv,NAGALAND,PHEK,nagaland,phek,1,True,[],False
+district wise rainfall normal.csv,NAGALAND,TUENSANG,nagaland,tuensang,1,True,[],False
+district wise rainfall normal.csv,NAGALAND,WOKHA,nagaland,wokha,1,True,[],False
+district wise rainfall normal.csv,NAGALAND,ZUNHEBOTO,nagaland,zunheboto,1,True,[],False
+district wise rainfall normal.csv,ORISSA,ANGUL,orissa,angul,1,False,[],False
+district wise rainfall normal.csv,ORISSA,BALASORE,orissa,balasore,1,False,[],False
+district wise rainfall normal.csv,ORISSA,BARGARH,orissa,bargarh,1,True,[],False
+district wise rainfall normal.csv,ORISSA,BHADRAK,orissa,bhadrak,1,True,[],False
+district wise rainfall normal.csv,ORISSA,BOLANGIR,orissa,bolangir,1,False,[],False
+district wise rainfall normal.csv,ORISSA,BOUDHGARH,orissa,boudhgarh,1,False,[],False
+district wise rainfall normal.csv,ORISSA,CUTTACK,orissa,cuttack,1,True,[],False
+district wise rainfall normal.csv,ORISSA,DEOGARH,orissa,deogarh,1,False,[],False
+district wise rainfall normal.csv,ORISSA,DHENKANAL,orissa,dhenkanal,1,True,[],False
+district wise rainfall normal.csv,ORISSA,GAJAPATI,orissa,gajapati,1,True,[],False
+district wise rainfall normal.csv,ORISSA,GANJAM,orissa,ganjam,1,True,[],False
+district wise rainfall normal.csv,ORISSA,JAGATSINGHAPU,orissa,jagatsinghapu,1,False,[],False
+district wise rainfall normal.csv,ORISSA,JAJPUR,orissa,jajpur,1,False,[],False
+district wise rainfall normal.csv,ORISSA,JHARSUGUDA,orissa,jharsuguda,1,True,[],False
+district wise rainfall normal.csv,ORISSA,KALAHANDI,orissa,kalahandi,1,True,[],False
+district wise rainfall normal.csv,ORISSA,KANDHAMAL/PHU,orissa,kandhamal/phu,1,False,[],False
+district wise rainfall normal.csv,ORISSA,KENDRAPARA,orissa,kendrapara,1,True,[],False
+district wise rainfall normal.csv,ORISSA,KEONDJHARGARH,orissa,keondjhargarh,1,False,[],False
+district wise rainfall normal.csv,ORISSA,KHURDA,orissa,khurda,1,False,[],False
+district wise rainfall normal.csv,ORISSA,KORAPUT,orissa,koraput,1,True,[],False
+district wise rainfall normal.csv,ORISSA,MALKANGIRI,orissa,malkangiri,1,True,[],False
+district wise rainfall normal.csv,ORISSA,MAYURBHANJ,orissa,mayurbhanj,1,True,[],False
+district wise rainfall normal.csv,ORISSA,NAWAPARA,orissa,nawapara,1,False,[],False
+district wise rainfall normal.csv,ORISSA,NAWARANGPUR,orissa,nawarangpur,1,False,[],False
+district wise rainfall normal.csv,ORISSA,NAYAGARH,orissa,nayagarh,1,True,[],False
+district wise rainfall normal.csv,ORISSA,PURI,orissa,puri,1,True,[],False
+district wise rainfall normal.csv,ORISSA,RAYAGADA,orissa,rayagada,1,True,[],False
+district wise rainfall normal.csv,ORISSA,SAMBALPUR,orissa,sambalpur,1,True,[],False
+district wise rainfall normal.csv,ORISSA,SONEPUR,orissa,sonepur,1,False,[],False
+district wise rainfall normal.csv,ORISSA,SUNDARGARH,orissa,sundargarh,1,True,[],False
+district wise rainfall normal.csv,PONDICHERRY,KARAIKAL,pondicherry,karaikal,1,True,[],False
+district wise rainfall normal.csv,PONDICHERRY,MAHE,pondicherry,mahe,1,True,[],False
+district wise rainfall normal.csv,PONDICHERRY,PONDICHERRY,pondicherry,pondicherry,1,False,[],False
+district wise rainfall normal.csv,PONDICHERRY,YANAM,pondicherry,yanam,1,True,[],False
+district wise rainfall normal.csv,PUNJAB,AMRITSAR,punjab,amritsar,1,True,[],False
+district wise rainfall normal.csv,PUNJAB,BARNALA,punjab,barnala,1,True,[],False
+district wise rainfall normal.csv,PUNJAB,BATHINDA,punjab,bathinda,1,True,[],False
+district wise rainfall normal.csv,PUNJAB,FARIDKOT,punjab,faridkot,1,True,[],False
+district wise rainfall normal.csv,PUNJAB,FATEHGARH SAH,punjab,fatehgarh sah,1,False,[],False
+district wise rainfall normal.csv,PUNJAB,FEROZEPUR,punjab,ferozepur,1,False,[],False
+district wise rainfall normal.csv,PUNJAB,GURDASPUR,punjab,gurdaspur,1,True,[],False
+district wise rainfall normal.csv,PUNJAB,HOSHIARPUR,punjab,hoshiarpur,1,True,[],False
+district wise rainfall normal.csv,PUNJAB,JALANDHAR,punjab,jalandhar,1,True,[],False
+district wise rainfall normal.csv,PUNJAB,KAPURTHALA,punjab,kapurthala,1,True,[],False
+district wise rainfall normal.csv,PUNJAB,LUDHIANA,punjab,ludhiana,1,True,[],False
+district wise rainfall normal.csv,PUNJAB,MANSA,punjab,mansa,1,True,[],False
+district wise rainfall normal.csv,PUNJAB,MOGA,punjab,moga,1,True,[],False
+district wise rainfall normal.csv,PUNJAB,MUKTSAR,punjab,muktsar,1,True,[],False
+district wise rainfall normal.csv,PUNJAB,NAWANSHAHR,punjab,nawanshahr,1,False,[],False
+district wise rainfall normal.csv,PUNJAB,PATIALA,punjab,patiala,1,True,[],False
+district wise rainfall normal.csv,PUNJAB,RUPNAGAR,punjab,rupnagar,1,True,[],False
+district wise rainfall normal.csv,PUNJAB,SANGRUR,punjab,sangrur,1,True,[],False
+district wise rainfall normal.csv,PUNJAB,SAS NAGAR(MGA),punjab,sas nagar(mga),1,False,[],False
+district wise rainfall normal.csv,PUNJAB,TARN TARAN,punjab,tarn taran,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,AJMER,rajasthan,ajmer,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,ALWAR,rajasthan,alwar,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,BANSWARA,rajasthan,banswara,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,BARAN,rajasthan,baran,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,BARMER,rajasthan,barmer,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,BHARATPUR,rajasthan,bharatpur,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,BHILWARA,rajasthan,bhilwara,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,BIKANER,rajasthan,bikaner,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,BUNDI,rajasthan,bundi,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,CHITTORGARH,rajasthan,chittorgarh,1,False,[],False
+district wise rainfall normal.csv,RAJASTHAN,CHURU,rajasthan,churu,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,DAUSA,rajasthan,dausa,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,DHOLPUR,rajasthan,dholpur,1,False,[],False
+district wise rainfall normal.csv,RAJASTHAN,DUNGARPUR,rajasthan,dungarpur,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,HANUMANGARH,rajasthan,hanumangarh,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,JAIPUR,rajasthan,jaipur,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,JAISALMER,rajasthan,jaisalmer,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,JALORE,rajasthan,jalore,1,False,[],False
+district wise rainfall normal.csv,RAJASTHAN,JHALAWAR,rajasthan,jhalawar,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,JHUNJHUNU,rajasthan,jhunjhunu,1,False,[],False
+district wise rainfall normal.csv,RAJASTHAN,JODHPUR,rajasthan,jodhpur,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,KARAULI,rajasthan,karauli,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,KOTA,rajasthan,kota,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,NAGAUR,rajasthan,nagaur,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,PALI,rajasthan,pali,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,PRATAPGARH(CHT,rajasthan,pratapgarh(cht,1,False,[],False
+district wise rainfall normal.csv,RAJASTHAN,RAJSAMAND,rajasthan,rajsamand,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,SAWAI MADHOPUR,rajasthan,sawai madhopur,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,SIKAR,rajasthan,sikar,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,SIROHI,rajasthan,sirohi,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,SRI GANGANAGA,rajasthan,sri ganganaga,1,False,[],False
+district wise rainfall normal.csv,RAJASTHAN,TONK,rajasthan,tonk,1,True,[],False
+district wise rainfall normal.csv,RAJASTHAN,UDAIPUR,rajasthan,udaipur,1,True,[],False
+district wise rainfall normal.csv,SIKKIM,EAST SIKKIM,sikkim,east sikkim,1,False,[],False
+district wise rainfall normal.csv,SIKKIM,NORTH SIKKIM,sikkim,north sikkim,1,False,[],False
+district wise rainfall normal.csv,SIKKIM,SOUTH SIKKIM,sikkim,south sikkim,1,False,[],False
+district wise rainfall normal.csv,SIKKIM,WEST SIKKIM,sikkim,west sikkim,1,False,[],False
+district wise rainfall normal.csv,TAMIL NADU,ARIYALUR,tamil nadu,ariyalur,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,CHENNAI,tamil nadu,chennai,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,COIMBATORE,tamil nadu,coimbatore,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,CUDDALORE,tamil nadu,cuddalore,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,DHARMAPURI,tamil nadu,dharmapuri,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,DINDIGUL,tamil nadu,dindigul,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,ERODE,tamil nadu,erode,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,KANCHIPURAM,tamil nadu,kanchipuram,1,False,[],False
+district wise rainfall normal.csv,TAMIL NADU,KANYAKUMARI,tamil nadu,kanyakumari,1,False,[],False
+district wise rainfall normal.csv,TAMIL NADU,KARUR,tamil nadu,karur,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,KRISHNAGIRI,tamil nadu,krishnagiri,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,MADURAI,tamil nadu,madurai,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,NAGAPATTINAM,tamil nadu,nagapattinam,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,NAMAKKAL,tamil nadu,namakkal,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,NILGIRIS,tamil nadu,nilgiris,1,False,[],False
+district wise rainfall normal.csv,TAMIL NADU,PERAMBALUR,tamil nadu,perambalur,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,PUDUKKOTTAI,tamil nadu,pudukkottai,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,RAMANATHAPURA,tamil nadu,ramanathapura,1,False,[],False
+district wise rainfall normal.csv,TAMIL NADU,SALEM,tamil nadu,salem,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,SIVAGANGA,tamil nadu,sivaganga,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,THANJAVUR,tamil nadu,thanjavur,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,THENI,tamil nadu,theni,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,THOOTHUKUDI,tamil nadu,thoothukudi,1,False,[],False
+district wise rainfall normal.csv,TAMIL NADU,TIRUCHIRAPPAL,tamil nadu,tiruchirappal,1,False,[],False
+district wise rainfall normal.csv,TAMIL NADU,TIRUNELVELI,tamil nadu,tirunelveli,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,TIRUPUR,tamil nadu,tirupur,1,False,[],False
+district wise rainfall normal.csv,TAMIL NADU,TIRUVALLUR,tamil nadu,tiruvallur,1,False,[],False
+district wise rainfall normal.csv,TAMIL NADU,TIRUVANNAMALA,tamil nadu,tiruvannamala,1,False,[],False
+district wise rainfall normal.csv,TAMIL NADU,TIRUVARUR,tamil nadu,tiruvarur,1,False,[],False
+district wise rainfall normal.csv,TAMIL NADU,VELLORE,tamil nadu,vellore,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,VILUPPURAM,tamil nadu,viluppuram,1,True,[],False
+district wise rainfall normal.csv,TAMIL NADU,VIRUDHUNAGAR,tamil nadu,virudhunagar,1,True,[],False
+district wise rainfall normal.csv,TRIPURA,DHALAI,tripura,dhalai,1,True,[],False
+district wise rainfall normal.csv,TRIPURA,NORTH TRIPURA,tripura,north tripura,1,True,[],False
+district wise rainfall normal.csv,TRIPURA,SOUTH TRIPURA,tripura,south tripura,1,True,[],False
+district wise rainfall normal.csv,TRIPURA,WEST TRIPURA,tripura,west tripura,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,AGRA,uttar pradesh,agra,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,ALIGARH,uttar pradesh,aligarh,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,ALLAHABAD,uttar pradesh,allahabad,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,AMBEDKAR NAGAR,uttar pradesh,ambedkar nagar,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,AURAIYA,uttar pradesh,auraiya,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,AZAMGARH,uttar pradesh,azamgarh,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,BADAUN,uttar pradesh,badaun,1,False,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,BAGPAT,uttar pradesh,bagpat,1,False,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,BAHRAICH,uttar pradesh,bahraich,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,BALLIA,uttar pradesh,ballia,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,BALRAMPUR,uttar pradesh,balrampur,1,True,"[""chhatisgarh / balrampur""]",False
+district wise rainfall normal.csv,UTTAR PRADESH,BANDA,uttar pradesh,banda,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,BARABANKI,uttar pradesh,barabanki,1,False,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,BAREILLY,uttar pradesh,bareilly,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,BASTI,uttar pradesh,basti,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,BIJNOR,uttar pradesh,bijnor,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,BULANDSHAHAR,uttar pradesh,bulandshahar,1,False,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,CHANDAULI,uttar pradesh,chandauli,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,DEORIA,uttar pradesh,deoria,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,ETAH,uttar pradesh,etah,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,ETAWAH,uttar pradesh,etawah,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,FAIZABAD,uttar pradesh,faizabad,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,FARRUKHABAD,uttar pradesh,farrukhabad,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,FATEHPUR,uttar pradesh,fatehpur,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,FIROZABAD,uttar pradesh,firozabad,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,GAUTAM BUDDHA,uttar pradesh,gautam buddha,1,False,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,GHAZIABAD,uttar pradesh,ghaziabad,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,GHAZIPUR,uttar pradesh,ghazipur,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,GONDA,uttar pradesh,gonda,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,GORAKHPUR,uttar pradesh,gorakhpur,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,HAMIRPUR,uttar pradesh,hamirpur,1,True,"[""himachal pradesh / hamirpur""]",False
+district wise rainfall normal.csv,UTTAR PRADESH,HARDOI,uttar pradesh,hardoi,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,JALAUN,uttar pradesh,jalaun,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,JAUNPUR,uttar pradesh,jaunpur,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,JHANSI,uttar pradesh,jhansi,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,JYOTIBA PHULE,uttar pradesh,jyotiba phule,1,False,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,KANNAUJ,uttar pradesh,kannauj,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,KANPUR DEHAT,uttar pradesh,kanpur dehat,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,KANPUR NAGAR,uttar pradesh,kanpur nagar,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,KANSHIRAM NAG,uttar pradesh,kanshiram nag,1,False,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,KAUSHAMBI,uttar pradesh,kaushambi,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,KHERI LAKHIMP,uttar pradesh,kheri lakhimp,1,False,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,KUSHINAGAR,uttar pradesh,kushinagar,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,LALITPUR,uttar pradesh,lalitpur,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,LUCKNOW,uttar pradesh,lucknow,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,MAHAMAYA NAGA,uttar pradesh,mahamaya naga,1,False,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,MAHARAJGANJ,uttar pradesh,maharajganj,1,False,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,MAHOBA,uttar pradesh,mahoba,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,MAINPURI,uttar pradesh,mainpuri,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,MATHURA,uttar pradesh,mathura,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,MAU,uttar pradesh,mau,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,MEERUT,uttar pradesh,meerut,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,MIRZAPUR,uttar pradesh,mirzapur,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,MORADABAD,uttar pradesh,moradabad,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,MUZAFFARNAGAR,uttar pradesh,muzaffarnagar,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,PILIBHIT,uttar pradesh,pilibhit,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,PRATAPGARH,uttar pradesh,pratapgarh,1,True,"[""rajasthan / pratapgarh""]",False
+district wise rainfall normal.csv,UTTAR PRADESH,RAE BARELI,uttar pradesh,rae bareli,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,RAMPUR,uttar pradesh,rampur,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,SAHARANPUR,uttar pradesh,saharanpur,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,SAHUJI MAHARA,uttar pradesh,sahuji mahara,1,False,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,SANT KABIR NGR,uttar pradesh,sant kabir ngr,1,False,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,SANT RAVIDAS,uttar pradesh,sant ravidas,1,False,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,SHAHJAHANPUR,uttar pradesh,shahjahanpur,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,SHRAVASTI NGR,uttar pradesh,shravasti ngr,1,False,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,SIDDHARTH NGR,uttar pradesh,siddharth ngr,1,False,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,SITAPUR,uttar pradesh,sitapur,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,SONBHADRA,uttar pradesh,sonbhadra,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,SULTANPUR,uttar pradesh,sultanpur,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,UNNAO,uttar pradesh,unnao,1,True,[],False
+district wise rainfall normal.csv,UTTAR PRADESH,VARANASI,uttar pradesh,varanasi,1,True,[],False
+district wise rainfall normal.csv,UTTARANCHAL,ALMORA,uttaranchal,almora,1,False,"[""uttarakhand / almora""]",False
+district wise rainfall normal.csv,UTTARANCHAL,BAGESHWAR,uttaranchal,bageshwar,1,False,"[""uttarakhand / bageshwar""]",False
+district wise rainfall normal.csv,UTTARANCHAL,CHAMOLI,uttaranchal,chamoli,1,False,"[""uttarakhand / chamoli""]",False
+district wise rainfall normal.csv,UTTARANCHAL,CHAMPAWAT,uttaranchal,champawat,1,False,"[""uttarakhand / champawat""]",False
+district wise rainfall normal.csv,UTTARANCHAL,DEHRADUN,uttaranchal,dehradun,1,False,"[""uttarakhand / dehradun""]",False
+district wise rainfall normal.csv,UTTARANCHAL,GARHWAL PAURI,uttaranchal,garhwal pauri,1,False,[],False
+district wise rainfall normal.csv,UTTARANCHAL,GARHWAL TEHRI,uttaranchal,garhwal tehri,1,False,[],False
+district wise rainfall normal.csv,UTTARANCHAL,HARIDWAR,uttaranchal,haridwar,1,False,[],False
+district wise rainfall normal.csv,UTTARANCHAL,NAINITAL,uttaranchal,nainital,1,False,"[""uttarakhand / nainital""]",False
+district wise rainfall normal.csv,UTTARANCHAL,PITHORAGARH,uttaranchal,pithoragarh,1,False,"[""uttarakhand / pithoragarh""]",False
+district wise rainfall normal.csv,UTTARANCHAL,RUDRAPRAYAG,uttaranchal,rudraprayag,1,False,"[""uttarakhand / rudraprayag""]",False
+district wise rainfall normal.csv,UTTARANCHAL,UDHAM SINGH N,uttaranchal,udham singh n,1,False,[],False
+district wise rainfall normal.csv,UTTARANCHAL,UTTARKASHI,uttaranchal,uttarkashi,1,False,"[""uttarakhand / uttarkashi""]",False
+district wise rainfall normal.csv,WEST BENGAL,BANKURA,west bengal,bankura,1,True,[],False
+district wise rainfall normal.csv,WEST BENGAL,BIRBHUM,west bengal,birbhum,1,True,[],False
+district wise rainfall normal.csv,WEST BENGAL,BURDWAN,west bengal,burdwan,1,False,[],False
+district wise rainfall normal.csv,WEST BENGAL,COOCH BEHAR,west bengal,cooch behar,1,False,[],False
+district wise rainfall normal.csv,WEST BENGAL,DARJEELING,west bengal,darjeeling,1,False,[],False
+district wise rainfall normal.csv,WEST BENGAL,EAST MIDNAPOR,west bengal,east midnapor,1,False,[],False
+district wise rainfall normal.csv,WEST BENGAL,HOOGHLY,west bengal,hooghly,1,False,[],False
+district wise rainfall normal.csv,WEST BENGAL,HOWRAH,west bengal,howrah,1,False,[],False
+district wise rainfall normal.csv,WEST BENGAL,JALPAIGURI,west bengal,jalpaiguri,1,True,[],False
+district wise rainfall normal.csv,WEST BENGAL,KOLKATA,west bengal,kolkata,1,True,[],False
+district wise rainfall normal.csv,WEST BENGAL,MALDA,west bengal,malda,1,False,[],False
+district wise rainfall normal.csv,WEST BENGAL,MURSHIDABAD,west bengal,murshidabad,1,True,[],False
+district wise rainfall normal.csv,WEST BENGAL,NADIA,west bengal,nadia,1,True,[],False
+district wise rainfall normal.csv,WEST BENGAL,NORTH 24 PARG,west bengal,north 24 parg,1,False,[],False
+district wise rainfall normal.csv,WEST BENGAL,NORTH DINAJPUR,west bengal,north dinajpur,1,False,[],False
+district wise rainfall normal.csv,WEST BENGAL,PURULIA,west bengal,purulia,1,False,[],False
+district wise rainfall normal.csv,WEST BENGAL,SOUTH 24 PARG,west bengal,south 24 parg,1,False,[],False
+district wise rainfall normal.csv,WEST BENGAL,SOUTH DINAJPUR,west bengal,south dinajpur,1,False,[],False
+district wise rainfall normal.csv,WEST BENGAL,WEST MIDNAPOR,west bengal,west midnapor,1,False,[],False
+datafile (1).xls,TAMILNADU,ARIYALUR,tamilnadu,ariyalur,248,False,"[""tamil nadu / ariyalur""]",False
+datafile (1).xls,TAMILNADU,CHENNAI,tamilnadu,chennai,248,False,"[""tamil nadu / chennai""]",False
+datafile (1).xls,TAMILNADU,COIMBATORE,tamilnadu,coimbatore,250,False,"[""tamil nadu / coimbatore""]",False
+datafile (1).xls,TAMILNADU,CUDDALORE,tamilnadu,cuddalore,248,False,"[""tamil nadu / cuddalore""]",False
+datafile (1).xls,TAMILNADU,DHARMAPURI,tamilnadu,dharmapuri,248,False,"[""tamil nadu / dharmapuri""]",False
+datafile (1).xls,TAMILNADU,DINDIGUL,tamilnadu,dindigul,250,False,"[""tamil nadu / dindigul""]",False
+datafile (1).xls,TAMILNADU,ERODE,tamilnadu,erode,248,False,"[""tamil nadu / erode""]",False
+datafile (1).xls,TAMILNADU,KANCHEEPURAM,tamilnadu,kancheepuram,248,False,"[""tamil nadu / kancheepuram""]",False
+datafile (1).xls,TAMILNADU,KANNIYAKUMARI,tamilnadu,kanniyakumari,250,False,"[""tamil nadu / kanniyakumari""]",False
+datafile (1).xls,TAMILNADU,KARUR,tamilnadu,karur,248,False,"[""tamil nadu / karur""]",False
+datafile (1).xls,TAMILNADU,KRISHNAGIRI,tamilnadu,krishnagiri,248,False,"[""tamil nadu / krishnagiri""]",False
+datafile (1).xls,TAMILNADU,MADURAI,tamilnadu,madurai,250,False,"[""tamil nadu / madurai""]",False
+datafile (1).xls,TAMILNADU,NAGAPPATTINAM,tamilnadu,nagappattinam,248,False,[],False
+datafile (1).xls,TAMILNADU,NAMAKKAL,tamilnadu,namakkal,248,False,"[""tamil nadu / namakkal""]",False
+datafile (1).xls,TAMILNADU,PERAMBALUR,tamilnadu,perambalur,248,False,"[""tamil nadu / perambalur""]",False
+datafile (1).xls,TAMILNADU,PUDUKKOTTAI,tamilnadu,pudukkottai,248,False,"[""tamil nadu / pudukkottai""]",False
+datafile (1).xls,TAMILNADU,RAMANATHAPURAM,tamilnadu,ramanathapuram,250,False,"[""tamil nadu / ramanathapuram""]",False
+datafile (1).xls,TAMILNADU,SALEM,tamilnadu,salem,248,False,"[""tamil nadu / salem""]",False
+datafile (1).xls,TAMILNADU,SIVAGANGA,tamilnadu,sivaganga,248,False,"[""tamil nadu / sivaganga""]",False
+datafile (1).xls,TAMILNADU,THANJAVUR,tamilnadu,thanjavur,248,False,"[""tamil nadu / thanjavur""]",False
+datafile (1).xls,TAMILNADU,THE NILGIRIS,tamilnadu,the nilgiris,248,False,"[""tamil nadu / the nilgiris""]",False
+datafile (1).xls,TAMILNADU,THENI,tamilnadu,theni,250,False,"[""tamil nadu / theni""]",False
+datafile (1).xls,TAMILNADU,THIRUVALLUR,tamilnadu,thiruvallur,248,False,"[""tamil nadu / thiruvallur""]",False
+datafile (1).xls,TAMILNADU,THIRUVARUR,tamilnadu,thiruvarur,248,False,"[""tamil nadu / thiruvarur""]",False
+datafile (1).xls,TAMILNADU,THOOTHUKKUDI,tamilnadu,thoothukkudi,250,False,"[""tamil nadu / thoothukkudi""]",False
+datafile (1).xls,TAMILNADU,TIRUCHIRAPPALLI,tamilnadu,tiruchirappalli,248,False,"[""tamil nadu / tiruchirappalli""]",False
+datafile (1).xls,TAMILNADU,TIRUNELVELI,tamilnadu,tirunelveli,250,False,"[""tamil nadu / tirunelveli""]",False
+datafile (1).xls,TAMILNADU,TIRUPPUR,tamilnadu,tiruppur,250,False,"[""tamil nadu / tiruppur""]",False
+datafile (1).xls,TAMILNADU,TIRUVANNAMALAI,tamilnadu,tiruvannamalai,248,False,"[""tamil nadu / tiruvannamalai""]",False
+datafile (1).xls,TAMILNADU,VELLORE,tamilnadu,vellore,248,False,"[""tamil nadu / vellore""]",False
+datafile (1).xls,TAMILNADU,VILUPPURAM,tamilnadu,viluppuram,248,False,"[""tamil nadu / viluppuram""]",False
+datafile (1).xls,TAMILNADU,VIRUDUNAGAR,tamilnadu,virudunagar,250,False,[],False
+datafile (2).xls,MAHARASHTRA,AHMADNAGAR,maharashtra,ahmadnagar,248,True,[],False
+datafile (2).xls,MAHARASHTRA,AKOLA,maharashtra,akola,248,True,[],False
+datafile (2).xls,MAHARASHTRA,AMRAVATI,maharashtra,amravati,248,True,[],False
+datafile (2).xls,MAHARASHTRA,AURANGABAD,maharashtra,aurangabad,248,True,"[""bihar / aurangabad""]",False
+datafile (2).xls,MAHARASHTRA,BHANDARA,maharashtra,bhandara,248,True,[],False
+datafile (2).xls,MAHARASHTRA,BID,maharashtra,bid,248,True,[],False
+datafile (2).xls,MAHARASHTRA,BULDANA,maharashtra,buldana,248,True,[],False
+datafile (2).xls,MAHARASHTRA,CHANDRAPUR,maharashtra,chandrapur,248,True,[],False
+datafile (2).xls,MAHARASHTRA,DHULE,maharashtra,dhule,248,True,[],False
+datafile (2).xls,MAHARASHTRA,GARHCHIROLI,maharashtra,garhchiroli,248,False,[],False
+datafile (2).xls,MAHARASHTRA,GONDIYA,maharashtra,gondiya,248,True,[],False
+datafile (2).xls,MAHARASHTRA,HINGOLI,maharashtra,hingoli,248,True,[],False
+datafile (2).xls,MAHARASHTRA,JALGAON,maharashtra,jalgaon,248,True,[],False
+datafile (2).xls,MAHARASHTRA,JALNA,maharashtra,jalna,248,True,[],False
+datafile (2).xls,MAHARASHTRA,KOLHAPUR,maharashtra,kolhapur,248,True,[],False
+datafile (2).xls,MAHARASHTRA,LATUR,maharashtra,latur,248,True,[],False
+datafile (2).xls,MAHARASHTRA,MUMBAI,maharashtra,mumbai,248,True,[],False
+datafile (2).xls,MAHARASHTRA,MUMBAI SUBURBAN,maharashtra,mumbai suburban,248,True,[],False
+datafile (2).xls,MAHARASHTRA,NAGPUR,maharashtra,nagpur,248,True,[],False
+datafile (2).xls,MAHARASHTRA,NANDED,maharashtra,nanded,248,True,[],False
+datafile (2).xls,MAHARASHTRA,NANDURBAR,maharashtra,nandurbar,248,True,[],False
+datafile (2).xls,MAHARASHTRA,NASHIK,maharashtra,nashik,248,True,[],False
+datafile (2).xls,MAHARASHTRA,OSMANABAD,maharashtra,osmanabad,248,True,[],False
+datafile (2).xls,MAHARASHTRA,PARBHANI,maharashtra,parbhani,248,True,[],False
+datafile (2).xls,MAHARASHTRA,PUNE,maharashtra,pune,248,True,[],False
+datafile (2).xls,MAHARASHTRA,RAIGARH,maharashtra,raigarh,248,True,"[""chhatisgarh / raigarh""]",False
+datafile (2).xls,MAHARASHTRA,RATNAGIRI,maharashtra,ratnagiri,248,True,[],False
+datafile (2).xls,MAHARASHTRA,SANGLI,maharashtra,sangli,248,True,[],False
+datafile (2).xls,MAHARASHTRA,SATARA,maharashtra,satara,248,True,[],False
+datafile (2).xls,MAHARASHTRA,SINDHUDURG,maharashtra,sindhudurg,248,True,[],False
+datafile (2).xls,MAHARASHTRA,SOLAPUR,maharashtra,solapur,248,True,[],False
+datafile (2).xls,MAHARASHTRA,THANE,maharashtra,thane,248,True,[],False
+datafile (2).xls,MAHARASHTRA,WARDHA,maharashtra,wardha,248,True,[],False
+datafile (2).xls,MAHARASHTRA,WASHIM,maharashtra,washim,248,True,[],False
+datafile (2).xls,MAHARASHTRA,YAVATMAL,maharashtra,yavatmal,248,True,[],False
+datafile.xls,TELANGANA,ADILABAD,telangana,adilabad,248,True,[],False
+datafile.xls,TELANGANA,HYDERABAD,telangana,hyderabad,248,False,[],False
+datafile.xls,TELANGANA,KARIMNAGAR,telangana,karimnagar,248,True,[],False
+datafile.xls,TELANGANA,KHAMMAM,telangana,khammam,248,True,[],False
+datafile.xls,TELANGANA,MAHBUBNAGAR,telangana,mahbubnagar,248,False,[],False
+datafile.xls,TELANGANA,MEDAK,telangana,medak,248,True,[],False
+datafile.xls,TELANGANA,NALGONDA,telangana,nalgonda,248,True,[],False
+datafile.xls,TELANGANA,NIZAMABAD,telangana,nizamabad,248,True,[],False
+datafile.xls,TELANGANA,RANGAREDDY,telangana,rangareddy,248,True,[],False
+datafile.xls,TELANGANA,WARANGAL,telangana,warangal,248,False,[],False
+india_rainfall_crop_yield_2014_2024.csv,Karnataka,Belagavi,karnataka,belagavi,198,False,[],False
+india_rainfall_crop_yield_2014_2024.csv,Karnataka,Bengaluru,karnataka,bengaluru,198,False,[],False
+india_rainfall_crop_yield_2014_2024.csv,Karnataka,Hubli,karnataka,hubli,198,False,[],False
+india_rainfall_crop_yield_2014_2024.csv,Karnataka,Mangalore,karnataka,mangalore,198,False,[],False
+india_rainfall_crop_yield_2014_2024.csv,Karnataka,Mysuru,karnataka,mysuru,198,False,[],False
+india_rainfall_crop_yield_2014_2024.csv,Maharashtra,Aurangabad,maharashtra,aurangabad,198,True,"[""bihar / aurangabad""]",False
+india_rainfall_crop_yield_2014_2024.csv,Maharashtra,Kolhapur,maharashtra,kolhapur,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Maharashtra,Nagpur,maharashtra,nagpur,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Maharashtra,Nashik,maharashtra,nashik,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Maharashtra,Pune,maharashtra,pune,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Punjab,Amritsar,punjab,amritsar,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Punjab,Bathinda,punjab,bathinda,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Punjab,Jalandhar,punjab,jalandhar,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Punjab,Ludhiana,punjab,ludhiana,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Punjab,Patiala,punjab,patiala,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Rajasthan,Ajmer,rajasthan,ajmer,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Rajasthan,Jaipur,rajasthan,jaipur,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Rajasthan,Jodhpur,rajasthan,jodhpur,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Rajasthan,Kota,rajasthan,kota,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Rajasthan,Udaipur,rajasthan,udaipur,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Tamil Nadu,Chennai,tamil nadu,chennai,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Tamil Nadu,Coimbatore,tamil nadu,coimbatore,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Tamil Nadu,Madurai,tamil nadu,madurai,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Tamil Nadu,Salem,tamil nadu,salem,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Tamil Nadu,Tiruchirappalli,tamil nadu,tiruchirappalli,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Uttar Pradesh,Agra,uttar pradesh,agra,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Uttar Pradesh,Kanpur,uttar pradesh,kanpur,198,False,[],False
+india_rainfall_crop_yield_2014_2024.csv,Uttar Pradesh,Lucknow,uttar pradesh,lucknow,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Uttar Pradesh,Meerut,uttar pradesh,meerut,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Uttar Pradesh,Varanasi,uttar pradesh,varanasi,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Uttarakhand,Almora,uttarakhand,almora,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Uttarakhand,Dehradun,uttarakhand,dehradun,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Uttarakhand,Haridwar,uttarakhand,haridwar,198,False,[],False
+india_rainfall_crop_yield_2014_2024.csv,Uttarakhand,Nainital,uttarakhand,nainital,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,Uttarakhand,Pauri,uttarakhand,pauri,198,False,[],False
+india_rainfall_crop_yield_2014_2024.csv,West Bengal,Darjeeling,west bengal,darjeeling,198,False,[],False
+india_rainfall_crop_yield_2014_2024.csv,West Bengal,Howrah,west bengal,howrah,198,False,[],False
+india_rainfall_crop_yield_2014_2024.csv,West Bengal,Kolkata,west bengal,kolkata,198,True,[],False
+india_rainfall_crop_yield_2014_2024.csv,West Bengal,Malda,west bengal,malda,198,False,[],False
+india_rainfall_crop_yield_2014_2024.csv,West Bengal,Siliguri,west bengal,siliguri,198,False,[],False

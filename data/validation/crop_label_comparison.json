@@ -1,0 +1,42 @@
+{
+  "recommendation_labels": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "yield_crop_labels": [
+    "Barley",
+    "Cotton",
+    "Maize",
+    "Millets",
+    "Pulses",
+    "Rice",
+    "Sugarcane",
+    "Wheat"
+  ],
+  "exact_casefold_crop_overlap": [
+    "cotton",
+    "maize",
+    "rice"
+  ],
+  "yield_duplicate_observation_keys": 2244
+}

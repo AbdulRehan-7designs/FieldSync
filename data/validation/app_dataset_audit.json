@@ -1,0 +1,173 @@
+{
+  "files": {
+    "crop_varieties": {
+      "rows": 5094,
+      "columns": 26,
+      "missing_schema_columns": [],
+      "extra_columns": [],
+      "duplicate_ids": 0,
+      "null_counts": {
+        "local_names": 0,
+        "category": 0,
+        "origin_state": 1309,
+        "origin_district": 2694,
+        "description": 0,
+        "drought_tolerance": 1845,
+        "flood_tolerance": 2127,
+        "salinity_tolerance": 2671,
+        "heat_tolerance": 2694,
+        "cold_tolerance": 2622,
+        "pest_resistance": 362,
+        "yield_potential": 2694,
+        "maturity_days": 2694,
+        "water_requirement": 0,
+        "soil_type_preference": 2694,
+        "altitude_range": 2673,
+        "season": 0,
+        "nutritional_highlights": 2694,
+        "source_reference": 0,
+        "data_confidence": 0,
+        "image_url": 5094,
+        "provenance": 0,
+        "modeled_basis": 2694
+      },
+      "provenance": {
+        "modeled": 2400,
+        "observed": 2694
+      },
+      "category": {
+        "Released Cultivar": 379,
+        "Landrace": 4009,
+        "Farmer Variety": 361,
+        "Improved Variety": 233,
+        "Wild Relative": 112
+      },
+      "crop_type": {
+        "Rice": 2844,
+        "Wheat": 150,
+        "Maize": 150,
+        "Sorghum": 150,
+        "Pearl Millet": 150,
+        "Finger Millet": 150,
+        "Chickpea": 150,
+        "Pigeonpea": 150,
+        "Groundnut": 150,
+        "Mustard": 150,
+        "Sesame": 150,
+        "Cotton": 150,
+        "Lentil": 150,
+        "Mungbean": 150,
+        "Black Gram": 150,
+        "Barley": 150
+      },
+      "data_confidence": {
+        "Inferred": 2400,
+        "Medium": 2694
+      }
+    },
+    "climate_regions": {
+      "rows": 735,
+      "columns": 17,
+      "missing_schema_columns": [],
+      "extra_columns": [],
+      "duplicate_ids": 0,
+      "null_counts": {
+        "district": 0,
+        "latitude": 0,
+        "longitude": 0,
+        "climate_zone": 0,
+        "primary_stress": 0,
+        "secondary_stresses": 0,
+        "avg_rainfall_mm": 0,
+        "avg_temperature_c": 0,
+        "soil_types": 0,
+        "current_crops": 0,
+        "vulnerability_score": 0,
+        "population_affected": 0,
+        "provenance": 0,
+        "modeled_basis": 0
+      },
+      "provenance": {
+        "modeled": 735
+      },
+      "climate_zone": {
+        "Sub-Humid": 309,
+        "Semi-Arid": 106,
+        "Humid": 128,
+        "Arid": 27,
+        "Coastal": 165
+      },
+      "primary_stress": {
+        "Cold": 17,
+        "Heat": 332,
+        "Drought": 87,
+        "Flood": 133,
+        "Salinity": 166
+      }
+    },
+    "variety_region_matches": {
+      "rows": 110250,
+      "columns": 10,
+      "missing_schema_columns": [],
+      "extra_columns": [],
+      "duplicate_ids": 0,
+      "null_counts": {
+        "suitability_score": 0,
+        "match_reasoning": 0,
+        "evidence_sources": 0,
+        "data_gaps": 0,
+        "recommended_by": 0,
+        "provenance": 0,
+        "modeled_basis": 0
+      },
+      "provenance": {
+        "modeled": 110145,
+        "observed_variety+modeled_region": 105
+      },
+      "score": {
+        "min": 60.0,
+        "max": 87.5,
+        "below_threshold": 0
+      },
+      "empty_evidence": 0,
+      "empty_gaps": 0
+    },
+    "seed_banks": {
+      "rows": 300,
+      "columns": 12,
+      "missing_schema_columns": [],
+      "extra_columns": [],
+      "duplicate_ids": 0,
+      "null_counts": {
+        "organization": 0,
+        "district": 0,
+        "latitude": 0,
+        "longitude": 0,
+        "varieties_count": 0,
+        "contact_info": 288,
+        "website": 288,
+        "provenance": 0,
+        "modeled_basis": 0
+      },
+      "provenance": {
+        "observed_institution": 12,
+        "modeled": 288
+      },
+      "with_contact": 12,
+      "with_website": 12
+    }
+  },
+  "referential_integrity": {
+    "matches_with_unknown_variety": 0,
+    "matches_with_unknown_region": 0,
+    "duplicate_match_pairs": 0,
+    "regions_without_matches": 0,
+    "varieties_without_matches": 3397
+  },
+  "coverage": {
+    "regions": 735,
+    "regions_with_matches": 735,
+    "varieties": 5094,
+    "varieties_with_matches": 1697
+  }
+}

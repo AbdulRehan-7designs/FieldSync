@@ -1,0 +1,18 @@
+{
+  "title": "Cost of Cultivation",
+  "publisher": "Directorate of Economics and Statistics, Department of Agriculture and Farmers Welfare, Government of India",
+  "dataset_portal": "India Data Portal",
+  "dataset_url": "https://ckandev.indiadataportal.com/dataset/41388795-3e3d-4c7e-82dc-d36335ad18b9/resource/be22e37e-acfc-43a9-859c-d4a066489a69",
+  "official_cost_estimates_url": "https://desagri.gov.in/document-report-category/cost-of-cultivation-production-estimates/",
+  "cost_concepts_url": "https://desagri.gov.in/document-report/cost-concept-cost-of-cultivation-production/",
+  "license": "Open Data Commons Attribution License",
+  "snapshot_year": "2021-22",
+  "cost_field": "cul_cost_c2",
+  "cost_basis": "C2",
+  "cost_unit": "INR per hectare",
+  "notes": [
+    "The source dataset contains observations from 1996-97 through 2021-22; this application snapshot retains the latest year only.",
+    "The C2 figures are historical nominal costs and are not inflation-adjusted or a current local quote.",
+    "Planner totals allocate area using the entered crop row counts and assume equal row widths; actual crop area and intercrop costs may differ."
+  ]
+}

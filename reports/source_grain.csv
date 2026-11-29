@@ -1,0 +1,15 @@
+source,spatial_unit,time_unit,period_covered,coarser_than_district,handling,recovery_method,notes
+Crop_recommendation.csv,unknown,none stated,not stated,unknown,spatial_grain_unverified,,
+DATA_DICTIONARY (1).csv,unknown; metadata references district fields,not observations,not established,unknown,not_observation,,Metadata describes a separate dataset; not source observations.
+datafile.xls,district,Date field; cadence undocumented,2020-01-01 to 2020-09-23,no,district_level_candidate,xlrd tolerant BIFF read,
+datafile (1).xls,district,Date field; cadence undocumented,2020-01-01 to 2020-09-23,no,district_level_candidate,xlrd tolerant BIFF read,
+datafile (2).xls,district,Date field; cadence undocumented,2020-01-01 to 2020-09-23,no,district_level_candidate,xlrd tolerant BIFF read,
+district wise rainfall normal.csv,district,monthly normals; reference period unknown,not stated,no,district_level_candidate,,
+india_rainfall_crop_yield_2014_2024.csv,district,year + season,2014-2024,no,district_level_candidate,,
+rainfall in india 1901-2015.csv,meteorological subdivision,annual (monthly columns/aggregates),1901-2015,yes,context_only,,Meteorological subdivision is coarser than district; keep at source grain.
+gis/output.shp,unknown (missing geometry source),unknown,unknown,unknown,not_applicable,,Missing source; no feature grain can be verified.
+gis/output.dbf,district attributes,none,boundary vintage unknown,no,geography_reference_only,,District-like names/codes; associated geometry and boundary vintage unverified.
+gis/output.shx,GIS metadata/index component,not applicable,not applicable,not_applicable,not_applicable,,"GIS bundle component, not an observation dataset."
+gis/output.prj,GIS metadata/index component,not applicable,not applicable,not_applicable,not_applicable,,"GIS bundle component, not an observation dataset."
+gis/output.cpg,GIS metadata/index component,not applicable,not applicable,not_applicable,not_applicable,,"GIS bundle component, not an observation dataset."
+fieldsync_salinity_focused_dataset.csv,unverified,unverified,unverified,unknown,profile_only_pending_source_review,,Additional source; source grain and provenance were not inferred from column names.
